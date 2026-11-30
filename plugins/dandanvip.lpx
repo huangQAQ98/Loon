@@ -1,13 +1,13 @@
 [Plugin]
-#!name=蛋蛋不语VIP解锁
+#!name=蛋蛋不语
  #!desc=解锁蛋蛋不语VIP会员功能
- #!author=Curtinp118[https://github.com/curtinp118/Loon]
- #!openUrl=https://github.com/curtinp118/Loon
+ #!author=Curtinp118[https://github.com/curtinp118/Loon],西八[https://github.com/huangQAQ98/Loon]
+ #!openUrl=https://testflight.apple.com/join/aX6mrETv
  #!homepage=https://github.com/huangQAQ98/Loon
- #!icon=https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/dandanbuyu.png
+ #!icon=https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/ddby.png
 #!system = iOS,iPadOS,macOS
 #!loon_version = 3.5.2(1004)
-#!date = 2026-9-30
+#!date = 2026-11-30
 
 [Rule]
 # 蛋蛋不语
@@ -26,6 +26,7 @@ IP-CIDR,38.76.202.248/32
 
 [Script]
 http-response ^http:\/\/38\.76\.202\.248:8000\/.*profiles.* script-path=https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/dandanvip/dandanvip_unlock.js, requires-body=true, timeout=10, tag=蛋蛋不语VIP解锁, enable=true
+http-response ^https:\/\/supabase\.opengl\.top\/+rest\/v1\/profiles(?:\?.*)?$ script-path=https://raw.githubusercontent.com/curtinp118/Scripthub/main/scripts/dandanvip/dandanvip_unlock.js, requires-body=true, timeout=10, tag=蛋蛋不语VIP解锁-Supabase, enable=true
 
 [MITM]
-hostname = 38.76.202.248
+hostname = 38.76.202.248, supabase.opengl.top
