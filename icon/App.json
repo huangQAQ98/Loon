@@ -1,6 +1,6 @@
 {
     "name": "西八图标库",
-    "description": "自制图标包丨更新时间：2026.11.22",
+    "description": "自制图标包丨更新时间：2026.11.30",
     "icons": [
         {
             "name": "LocalDevVPN",
@@ -116,7 +116,11 @@
         },
         {
             "name": "黑料网",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/heiliao1.png"       
+            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/heiliao1.png"              
+        },
+        {
+            "name": "NBPro",
+            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/NBPro.png"       
         }
     ]
 }
