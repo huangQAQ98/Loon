@@ -24,7 +24,7 @@ iTunes-ddgksf2013 = switch, false, true, tag = iTunes-ddgksf2013, desc = 是否�
 
 iTunes-Guding88 = switch, false, true, tag = iTunes-Guding88, desc = 是否启用Guding88的脚本来解锁iTunes系列
 
-Enabled = switch, false, true, tag = iTunes-Byby, desc = 是否启用Byby的脚本来解锁iTunes系列
+Enabled = input, "true", tag = 启用解锁, desc = 是否启用会员解锁。true：拦截请求并注入凭证；false：不处理，直接放行。
 Expires = input, "2099-09-09", tag = 订阅到期日期, desc = 设置订阅到期日期，格式为YYYY-MM-DD。默认为2099-09-09。
 Country = input, "HK", tag = App Store国家/地区, desc = 用于查询内购产品的App Store国家/地区代码，填写两位大写ISO 3166-1代码。建议填写下载该App的App Store地区。默认HK兼容性较好；国区独占或限定促销App需填写CN，否则产品未在该地区上架可能导致解锁失败。
 
@@ -39,6 +39,6 @@ response if ${url} ~= /^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$/i the
 response if ${url} ~= /^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$/i then script("https://raw.githubusercontent.com/Guding88/Script/main/APPheji_iTunes.js") with enable=${iTunes-Guding88}, tag="[iTunes]会员Crack@Guding88", requires_body=true
 
 # Byby
-request if ${url} ~= /^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt/i then script("https://raw.githubusercontent.com/reven.jsforbaby.workers.dev/reven/loon-itunes.js", {${Enabled}, ${Expires}, ${Country}}) with tag="[iTunes]Crack Relay", requires_body=true
+request if ${url} ~= /^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt/i then script("https://reven.jsforbaby.workers.dev/reven/loon-itunes.js", {${Enabled}, ${Expires}, ${Country}}) with tag="[iTunes]会员Crack@Byby", requires_body=true
 [MitM]
 hostname = buy.itunes.apple.com
