@@ -62,7 +62,7 @@ URL-REGEX, "^http:\/\/103\.37\.155\.60\/fetch", REJECT
 [Rewrite]
 request if ${url} ~= /^https?:\/\/(httpdns|httpdnsvip|httpdnsmultiapi|httpdnsmultiapivip)\.meituan\.com\//i then reject(200)
 
-# request if ${url} ~= /^http:\/\/103\.37\.155\.60\/fetch/i then reject(200)
+request if ${url} ~= /^http:\/\/103\.37\.155\.60\/fetch/i then reject(200)
 
 [Script]
 response if ${url} ~= /^https?:\/\/apimobile\.meituan\.com\/aggroup\/indexTab/i then script("https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/MT.js") with tag="[美团]精简底部Tab栏", timeout=60, requires_body=true
