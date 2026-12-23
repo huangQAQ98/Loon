@@ -1,9 +1,13 @@
 #!name = B站链接跳轻哩
 #!desc = bilibili.com 视频/番剧/直播/UP主/专栏/动态链接自动跳转轻哩 LiLite
-#!author = Nono
-#!icon = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Bilibili.png
-#!date = 2026-12-20
 #!tag = 工具
+#!openUrl = https://testflight.apple.com/join/5X64cbk5
+#!author =西八[https://github.com/huangQAQ98/Loon]
+#!homepage =https://github.com/huangQAQ98/Loon
+#!icon = https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/qingli.png
+#!system = iOS,iPadOS,macOS
+#!loon_version = 3.5.4(1008)
+#!date = 2026-12-23 21:14:00
 
 [Rewrite]
 request if ${url} ~= /^https?:\/\/(www\.|m\.)?bilibili\.com\/(video|bangumi\/play|read)\/([^\/\?#]+)/i as urlMatch then redirect(302, "piliplus://video/${urlMatch.3}")
