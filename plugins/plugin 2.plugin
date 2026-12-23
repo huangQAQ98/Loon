@@ -1,0 +1,16 @@
+#!name = B站链接跳轻哩
+#!desc = bilibili.com 视频/番剧/直播/UP主/专栏/动态链接自动跳转轻哩 LiLite
+#!author = Nono
+#!icon = https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Bilibili.png
+#!date = 2026-12-20
+#!tag = 工具
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/(www\.|m\.)?bilibili\.com\/(video|bangumi\/play|read)\/([^\/\?#]+)/i as urlMatch then redirect(302, "piliplus://video/${urlMatch.3}")
+request if ${url} ~= /^https?:\/\/(www\.|m\.)?bilibili\.com\/(opus|dynamic)\/(\d+)/i as urlMatch then redirect(302, "piliplus://dynamic/${urlMatch.3}")
+request if ${url} ~= /^https?:\/\/live\.bilibili\.com\/(\d+)/i as urlMatch then redirect(302, "piliplus://live/${urlMatch.1}")
+request if ${url} ~= /^https?:\/\/space\.bilibili\.com\/(\d+)/i as urlMatch then redirect(302, "piliplus://user/${urlMatch.1}")
+request if ${url} ~= /^https?:\/\/t\.bilibili\.com\/(\d+)/i as urlMatch then redirect(302, "piliplus://dynamic/${urlMatch.1}")
+
+[Mitm]
+hostname = www.bilibili.com, m.bilibili.com, bilibili.com, live.bilibili.com, space.bilibili.com, t.bilibili.com
