@@ -129,6 +129,10 @@
         {
             "name": "Muse",
             "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/Muse.png"
+        },
+        {
+            "name": "Tailscale",
+            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/Tailscale.png"
         }
     ]
 }
