@@ -1,25 +1,22 @@
-[Plugin]
 #!name = 公考雷达
-#!desc = 净化开屏和我的页面，星钻会员破解
+#!desc = 合并版：去开屏/弹窗/浮窗/角标/横条广告（Hey公考雷达 v5）+ 星钻会员解锁（gkld）+ 拦截友盟与上报。支持公考雷达 6.8.0。
 #!openUrl = https://apps.apple.com/app/id1337474440
-#!author =西八[https://github.com/huangQAQ98/Loon]
-#!tag = 去广告
-#!homepage =https://github.com/huangQAQ98/Loon
-#!icon = 
-#!system = iOS,iPadOS,macOS
+#!author = 西八[https://github.com/huangQAQ98/Loon]（去广告脚本 by Hey-sayiwanna，会员脚本 by xiaomaoJT）
+#!tag = 去广告, 会员解锁
+#!homepage = https://github.com/huangQAQ98/Loon
+#!icon = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/kaogongleida.png
+#!system = iOS,iPadOS
 #!loon_version = 3.5.2(996)
-#!date = 2026-10-03
+#!date = 2026-12-25
 
 [Rewrite]
 https:\/\/errlog\.umeng\.com\/api\/crashsdk\/logcollect - reject
-https:\/\/api\.gongkaoleida\.com\/api\/v.+\/my\/index - reject
 https:\/\/api\.gongkaoleida\.com\/api\/v.+\/sets\/getAllTips - reject
-https:\/\/api\.gongkaoleida\.com\/api\/v.+\/ad\/info - reject
 https:\/\/report\.gongkaoleida\.com - reject
 
 [Script]
-http-response https:\/\/api\.gongkaoleida\.com\/api script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/gkld.js, requires-body=true, timeout=60, tag=gkld
+http-response ^https?:\/\/api\.gongkaoleida\.com\/api\/(?:v2\/ad\/info|v5\/getGlobalPopupInfo|v1\/getUserOpenCreenAdStatus|v1\/index\/operate|home\/v6\/index|home\/v1\/enterprise\/header|v5\/my\/index|v[\d_]+\/faq\/remind\/index|v6\/remind\/examDynamic)\? script-path=https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Gongkaoleida/GongkaoleidaPure.v5.js, requires-body=true, timeout=10, tag=公考雷达去广告
+http-response https:\/\/api\.gongkaoleida\.com\/api script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/gkld.js, requires-body=true, timeout=60, tag=公考雷达星钻会员
 
 [MITM]
-hostname = errlog.umeng.com, api.gongkaoleida.com, report.gongkaoleida.com
-
+hostname = api.gongkaoleida.com, errlog.umeng.com, report.gongkaoleida.com
