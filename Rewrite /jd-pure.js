@@ -317,7 +317,7 @@ try {
   if (url.includes("functionId=welcomeHome")) {
     if (obj?.multipleTabs?.content?.data) {
       obj.multipleTabs.content.data = obj.multipleTabs.content.data.filter(t => t.tabName !== "新品");
-      for (const t of obj.multipleTabs.content.data) { delete t.searchWordImg; delete t.ildlottieUrl; }
+      for (const t of obj.multipleTabs.content.data) { delete t.searchWordImg; delete t.ildlottieUrl; delete t.labelNormal; delete t.labelDark; delete t.labelDeep; t.keepLabel = 0; }
     }
     if (Array.isArray(obj?.floorList)) {
       obj.floorList = obj.floorList.filter(f => !/领60元优惠|学生专区|礼遇季/.test(JSON.stringify(f)));
