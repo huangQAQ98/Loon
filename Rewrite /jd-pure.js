@@ -314,7 +314,16 @@ try {
       if (Array.isArray(tn.cardList)) tn.cardList = tn.cardList.filter(c => !JSON.stringify(c).includes("盲盒"));
     }
   }
-  if (url.includes("functionId=welcomeHome") || url.includes("functionId=getTabHomeInfo")) walk(obj);
+  if (url.includes("functionId=welcomeHome")) {
+    if (obj?.multipleTabs?.content?.data) {
+      obj.multipleTabs.content.data = obj.multipleTabs.content.data.filter(t => t.tabName !== "新品");
+      for (const t of obj.multipleTabs.content.data) { delete t.searchWordImg; delete t.ildlottieUrl; }
+    }
+    if (Array.isArray(obj?.floorList)) {
+      obj.floorList = obj.floorList.filter(f => !/领60元优惠|学生专区|礼遇季/.test(JSON.stringify(f)));
+    }
+  }
+  if (url.includes("functionId=getTabHomeInfo")) walk(obj);
 } catch (e) {}
 
 $done({ body: JSON.stringify(obj) });
