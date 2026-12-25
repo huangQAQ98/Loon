@@ -16,7 +16,7 @@ request if ${url} ~= /^https:\/\/app-api\.smzdm\.com\/util\/loading\?/i then rej
 request if ${url} ~= /^https:\/\/h5\.smzdm\.com\/user\/coupon\/coupon_list\?/i then reject_dict(404)
 request if ${url} ~= /^https:\/\/user-api\.smzdm\.com\/vip\/bottom_card_list\?/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/article-api\.smzdm\.com\/publish\/get_bubble\?/i then reject_dict(200)
-request if ${url} ~= /^https:\/\/s-api\.smzdm\.com\/sou\/(search_default_keyword|popup_coupon)\?/i then reject_dict(200)
+request if ${url} ~= /^https:\/\/s-api\.smzdm\.com\/sou\/(search_default_keyword|search_keyword_redirect_urls|popup_coupon)\?/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/haojia\.m\.smzdm\.com\/detail_modul\/(other_modul|wiki_related_modul)/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/s3\.zdmimg\.com\/third\/index/i then reject_dict(200)
 response if ${url} ~= /^https:\/\/haojia-api\.smzdm\.com\/home\/list\?/i then response.json.jq("del(.data.header_operation.theme) | .data.rows |= map(select(.cell_type == \"39001\")) | .data.banner_v2 |= map(select(.cell_type == \"21028\"))")
