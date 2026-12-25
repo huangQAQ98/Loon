@@ -317,10 +317,10 @@ try {
   if (url.includes("functionId=welcomeHome")) {
     if (obj?.multipleTabs?.content?.data) {
       obj.multipleTabs.content.data = obj.multipleTabs.content.data.filter(t => t.tabName !== "新品");
-      for (const t of obj.multipleTabs.content.data) { delete t.searchWordImg; delete t.ildlottieUrl; delete t.labelNormal; delete t.labelDark; delete t.labelDeep; t.keepLabel = 0; }
+      for (const t of obj.multipleTabs.content.data) { delete t.searchWordImg; delete t.ildlottieUrl; t.labelNormal = ""; t.labelDark = ""; t.labelDeep = ""; t.keepLabel = 0; t.labelWidth = 0; t.useTabWord = 0; }
     }
     if (Array.isArray(obj?.floorList)) {
-      obj.floorList = obj.floorList.filter(f => !/领60元优惠|学生专区|礼遇季/.test(JSON.stringify(f)));
+      obj.floorList = obj.floorList.filter(f => !/领60元优惠|学生专区|礼遇季|品质生活|直播低价|爆品好价/.test(JSON.stringify(f)));
     }
   }
   if (url.includes("functionId=getTabHomeInfo")) walk(obj);
