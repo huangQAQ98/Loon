@@ -1,5 +1,5 @@
 #!name = 什么值得买
-#!desc = 去广告（基于可莉版规则）+ 我的页去「精选活动」+ 底栏去「发布」按钮 + 兴趣频道只留「首页」
+#!desc = 去广告（基于可莉版规则）+ 我的页去「精选活动」+ 发布菜单清空 + 兴趣频道精简
 #!openUrl = https://apps.apple.com/app/id1033361069
 #!author = 西八[https://github.com/huangQAQ98/Loon]（去广告规则参考可莉、怎么肥事）
 #!tag = 去广告, 界面净化
@@ -27,7 +27,7 @@ response if ${url} ~= /^https:\/\/(haojia-api\.smzdm\.com\/detail\/\d+|haojia-cd
 response if ${url} ~= /^https:\/\/post\.m\.smzdm\.com\/ajax_app\/ajax_get_footer_list\?/i then response.json.jq("del(.data.tuiguang_ad, .data.activity_banner)")
 
 [Script]
-http-response ^https?:\/\/(?:app-api\.smzdm\.com\/(?:util\/update|util\/interest\/interest_user|mychannel\/list)|user-api\.smzdm\.com\/(?:vip|info\/core|util\/init_user)|homepage-api\.smzdm\.com\/v3\/home|article-api\.smzdm\.com\/(?:api\/client_collected\/config|api\/shequ\/common\/nologin)|interest-api\.smzdm\.com\/interest\/home_interest_icon_list) script-path=https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/smzdm-pure.js, requires-body=true, timeout=10, tag=什么值得买净化
+http-response ^https?:\/\/(?:app-api\.smzdm\.com\/util\/update|user-api\.smzdm\.com\/vip(?:\?|$)|homepage-api\.smzdm\.com\/v3\/home|article-api\.smzdm\.com\/api\/shequ\/common\/nologin|interest-api\.smzdm\.com\/interest\/home_interest_icon_list) script-path=https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/smzdm-pure.js, requires-body=true, timeout=10, tag=什么值得买净化
 
 [MITM]
-hostname = interest-api.smzdm.com, app-api.smzdm.com, homepage-api.smzdm.com, h5.smzdm.com, haojia-api.smzdm.com, haojia.m.smzdm.com, user-api.smzdm.com, article-api.smzdm.com, s-api.smzdm.com, haojia-cdn.smzdm.com, post.m.smzdm.com, article-api.smzdm.com, s3.zdmimg.com
+hostname = app-api.smzdm.com, article-api.smzdm.com, h5.smzdm.com, haojia-api.smzdm.com, haojia-cdn.smzdm.com, haojia.m.smzdm.com, homepage-api.smzdm.com, interest-api.smzdm.com, post.m.smzdm.com, s-api.smzdm.com, s3.zdmimg.com, user-api.smzdm.com
