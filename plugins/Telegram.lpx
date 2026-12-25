@@ -7,7 +7,7 @@
 #!system = iOS,iPadOS,tvOS,macOS
 #!loon_version=3.5.2(1005)
 #!homepage=https://github.com/huangQAQ98/Loon
-#!date=2026-10-30 12:00
+#!date=2026-12-25
 
 [Argument]
 tgapp = select, "Telegram", "Swiftgram", "Nagram", "Turrit", "iMe", "Nicegram", "Lingogram", tag = 跳转至对应客户端
@@ -58,7 +58,7 @@ request if ${url} ~= /^(https?:\/\/)?(?:t\.me|telegram\.(?:me|dog))\/(.+)/ as ur
 request if ${url} ~= /^(https?:\/\/)?(?:t\.me|telegram\.(?:me|dog))\/(.+)/ as urlMatch && ${tgapp} == "Lingogram" then redirect(307, "lingo://resolve?domain=${urlMatch.2}")
 
 [Script]
-response if ${url} ~= /^https?:\/\/(t\.me|telegram\.(me|dog))\/(.+)/i then script("https://loon.103516.xyz/Script/Telegram/Telegram.redirect.js", {${tgapp}}) with tag="[Telegram]t.me重定向", requires_body=false
+response if ${url} ~= /^https?:\/\/(t\.me|telegram\.(me|dog))\/(.+)/i then script("https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/Telegram.redirect.js", {${tgapp}}) with tag="[Telegram]t.me重定向", requires_body=false
 
 [MitM]
 hostname = t.me, telegram.me, telegram.dog
