@@ -30,7 +30,7 @@
     delete d.create_inspiration_button;
   }
   if (/user-api\.smzdm\.com\/vip/.test(url)) {
-    for (const k of ["activity_entrance_info", "big_banner", "top_banner", "banner_switch", "yaoqingshaiwu", "right_info", "qianbao", "xinren_fuli", "creator_center"]) delete d[k];
+    for (const k of ["activity_entrance_info", "big_banner", "top_banner", "banner_switch", "yaoqingshaiwu", "right_info", "xinren_fuli", "creator_center"]) delete d[k];
     d.creator_switch = 0;
     d.featured_activitys = [];
   }
