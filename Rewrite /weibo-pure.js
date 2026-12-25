@@ -661,7 +661,7 @@
           for (const cat of pd.categories || []) {
             if (Array.isArray(cat.pageDatas)) {
               const i = cat.pageDatas.findIndex((g) => g && g.title === "最新微博");
-              if (i > 0) { const [g] = cat.pageDatas.splice(i, 1); g.navigation_title = "最新微博"; cat.pageDatas.unshift(g); }
+              if (i > 0) { const [g] = cat.pageDatas.splice(i, 1); const first = cat.pageDatas[0]; if (first) { const t = g.gid; g.gid = first.gid; first.gid = t; } g.navigation_title = "最新微博"; cat.pageDatas.unshift(g); }
             }
           }
         }
@@ -1048,6 +1048,10 @@
     }
 
     // 14. 「我」页面与个人主页（只去不可关推广，完全尊重用户在「更多功能」内的开关选择）
+    if (url.includes("/2/push/applet")) {
+      try { const bad = /年度报告|年度推荐|微博星宝|WBTI|跨年|夸晚|电影愿/; if (obj.wbox && Array.isArray(obj.wbox.bundles)) obj.wbox.bundles = obj.wbox.bundles.filter((b) => !bad.test(JSON.stringify(b && (b.appName || b.title || b.name || "")))); } catch (_) {}
+      return finish();
+    }
     if (url.includes("/2/profile/me")) {
       try {
         const bad = /年度报告|年度推荐|微博星宝|WBTI|跨年|我们的「夸」晚|夸晚|电影愿/;
