@@ -65,8 +65,8 @@
     };
     scan(j.data, "data", 0);
     const topKeys = j.data && typeof j.data === "object" ? Object.keys(j.data).join(",") : typeof j.data;
-    console.log("[SMZDM-DIAG] " + url.replace(/\?.*/, "") + " keys=" + topKeys + " hits=" + hits.join(" | "));
-  } catch (e) { console.log("[SMZDM-DIAG] err " + e); }
+    if (/util\/update|mychannel|init_user|info\/core|interest_user/.test(url)) $notification.post("SMZDM诊断", url.replace(/^https?:\/\/[^/]+/, "").replace(/\?.*/, "") + " keys=" + topKeys, hits.join(" | ") || "无关键词命中");
+  } catch (e) {  }
   const d = j.data;
   if (d && typeof d === "object") {
     if (/\/util\/update/.test(url)) {
