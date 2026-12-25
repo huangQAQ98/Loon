@@ -661,7 +661,7 @@
           for (const cat of pd.categories || []) {
             if (Array.isArray(cat.pageDatas)) {
               const i = cat.pageDatas.findIndex((g) => g && g.title === "最新微博");
-              if (i > 0) { const [g] = cat.pageDatas.splice(i, 1); const first = cat.pageDatas[0]; if (first) { const t = g.gid; g.gid = first.gid; first.gid = t; } g.navigation_title = "最新微博"; cat.pageDatas.unshift(g); }
+              if (i > 0) { const [g] = cat.pageDatas.splice(i, 1); g.navigation_title = "最新微博"; cat.pageDatas.unshift(g); }
             }
           }
         }
