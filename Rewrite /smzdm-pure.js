@@ -53,7 +53,7 @@
         });
     }
     delete d.theme; delete d.widget; delete d.operation_float_screen;
-    if (d.header_operation) delete d.header_operation.interest_square;
+    if (d.header_operation) { delete d.header_operation.interest_square; d.header_operation.left_menu_switch = "0"; }
   }
   $done({ body: JSON.stringify(j) });
 })();
