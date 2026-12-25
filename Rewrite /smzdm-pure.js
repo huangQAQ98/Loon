@@ -53,6 +53,20 @@
     return v;
   };
 
+
+  // 临时诊断：记录结构（键名与关键词字符串），定位板块字段后移除
+  try {
+    const hits = [];
+    const scan = (v, path, depth) => {
+      if (depth > 6 || hits.length > 80) return;
+      if (Array.isArray(v)) { v.slice(0, 30).forEach((x, i) => scan(x, path + "[" + i + "]", depth + 1)); return; }
+      if (v && typeof v === "object") { for (const k of Object.keys(v)) scan(v[k], path + "." + k, depth + 1); return; }
+      if (typeof v === "string" && /精选活动|发布|首页|广场|排行榜|电竞房|兴趣|好价|我的|频道|活动/.test(v) && v.length < 40) hits.push(path + "=" + v);
+    };
+    scan(j.data, "data", 0);
+    const topKeys = j.data && typeof j.data === "object" ? Object.keys(j.data).join(",") : typeof j.data;
+    console.log("[SMZDM-DIAG] " + url.replace(/\?.*/, "") + " keys=" + topKeys + " hits=" + hits.join(" | "));
+  } catch (e) { console.log("[SMZDM-DIAG] err " + e); }
   const d = j.data;
   if (d && typeof d === "object") {
     if (/\/util\/update/.test(url)) {
