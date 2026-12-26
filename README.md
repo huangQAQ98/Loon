@@ -1,199 +1,93 @@
-# Loon 配置仓库
+<p align="center"><img src="assets/banner.svg" alt="Loon 仓库导航" width="100%"></p>
 
-个人 Loon 代理配置，包含主配置、插件、脚本和规则集。
-- **Rewrite**：脚本文件
-- **plugins**：Loon插件
-- **profile**：自用配置文件
-- **rules**：分流规则
+<p align="center">
+  <a href="#主配置"><img src="https://img.shields.io/badge/主配置-1-007AFF?style=for-the-badge" alt="主配置 1"></a>
+  <a href="#插件"><img src="https://img.shields.io/badge/插件-53-lightgrey?style=for-the-badge" alt="插件 53"></a>
+  <a href="#分流"><img src="https://img.shields.io/badge/分流-4-lightgrey?style=for-the-badge" alt="分流 4"></a>
+</p>
 
-## 目录
-- [仓库说明](#仓库说明)
-- [使用声明](#使用声明)
-- [配置模板](#配置模板)
-- [插件列表](#插件列表)
-- [配置说明](#配置说明)
-- [特别致谢](#特别致谢)
+> 插件和分流一站找齐，点「安装」唤起 Loon 导入。共 58 个文件。找插件用浏览器 Ctrl+F。
 
-## 仓库说明
+## 主配置
+
+| 图标 | 名称 | 导入 |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Loon.png" width="48" height="48" alt="主配置"> | **[Loon 主配置](profile/Loon.conf)** `2026-12-26` `Loon.conf`<br>同步自本人手机当前配置：GitHub/Muse/YouTube/Twitter/Telegram 策略组 + 地区时延优选 + 兜底，远程分流规则与插件列表齐全<br><sub>机场订阅与 MITM 证书已脱敏，导入后请自行填写订阅并生成证书</sub> | [![导入](https://img.shields.io/badge/导入-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fprofile%2FLoon.conf) |
+
+## 插件
+
+> 53 个 · 点「安装」导入 Loon
+
+| 图标 | 名称 | 安装 |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ColorfulCloudsWeatherPro.png" width="48" height="48" alt="彩云天气Pro"> | **[彩云天气Pro](plugins/CaiYun.lpx)** `2026-12-26` `CaiYun.lpx`<br>去除彩云天气Pro广告：首页/我的页弹窗与推广、会员横幅、完善资料领SVIP胶囊、奖励计划卡片、工具箱模块、底栏小助手入口、消息红色角标，保留 …<br><sub>作者：西八, 可莉🅥</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FCaiYun.lpx) |
+| <img src="https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/kaogongleida.png" width="48" height="48" alt="公考雷达"> | **[公考雷达](plugins/GKLD.lpx)** `2026-12-25` `GKLD.lpx`<br>合并版：去开屏/弹窗/浮窗/角标/横条广告（Hey公考雷达 v5）+ 星钻会员解锁（gkld）+ 拦截友盟与上报；「我的」页横幅往下全删，只留头…<br><sub>作者：西八去广告脚本 by Hey-sayiwanna，会员脚本 by xiaomaoJT）</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FGKLD.lpx) |
+| <img src="https://rucu6.pages.dev/Icons/app/jingdong.png" width="48" height="48" alt="京东"> | **[京东](plugins/JD.lpx)** `2026-12-25` `JD.lpx`<br>去广告净化：我的页去盲盒条/等待收货条，首页去新品/外卖角标/右上角广告/学生专区/品质生活/直播低价模块，商品详情比价<br><sub>作者：西八,小白脸,githubdulong,RuCu6,Maasea</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FJD.lpx) |
+| <img src="https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/KuwoMusic.png" width="48" height="48" alt="酷我音乐"> | **[酷我音乐](plugins/KuWo.lpx)** `2026-12-25` `KuWo.lpx`<br>过滤酷我音乐广告，去除首页用户信息行、推荐卡片排与年度听歌报告横幅，解锁会员功能。 使用前请在BoxJS中添加订阅https://raw.git…<br><sub>作者：西八, 可莉🅥, Yuheng0101</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FKuWo.lpx) |
+| <img src="https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/PinDuoDuo.png" width="48" height="48" alt="拼多多"> | **[拼多多](plugins/PDD.lpx)** `2026-12-25` `PDD.lpx`<br>去广告净化（基于 Hey拼多多 v19）：去除开屏/弹窗广告，精简首页、商品页和个人中心；底栏「多多视频」可通过插件开关控制显示（默认显示，关掉…<br><sub>作者：西八,Hey-sayiwanna</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FPDD.lpx) |
+| <img src="https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/smzdm.png" width="48" height="48" alt="什么值得买"> | **[什么值得买](plugins/SMZDM.lpx)** `2026-12-25` `SMZDM.lpx`<br>去广告（基于可莉版规则）+ 我的页去「精选活动」+ 发布菜单清空 + 兴趣频道精简<br><sub>作者：西八去广告规则参考可莉、怎么肥事）</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FSMZDM.lpx) |
+| <img src="https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png" width="48" height="48" alt="Telegram"> | **[Telegram](plugins/Telegram.lpx)** `2026-12-25` `Telegram.lpx`<br>Telegram外部链接跳转并将tg的垃圾IP转移到好的IP上<br><sub>作者：恩秀,西八</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FTelegram.lpx) |
+| <img src="https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/WeiBo.png" width="48" height="48" alt="微博"> | **[微博](plugins/Weibo.lpx)** `2026-12-25` `Weibo.lpx`<br>去广告净化（基于 Hey微博 v28）：去开屏/弹窗/信息流/评论区广告，封任务中心；发现页只留热搜（去热点/焦点/热转/指数整块），我的页去活…<br><sub>作者：西八,Hey-sayiwanna</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FWeibo.lpx) |
+| <img src="https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/iWallBiZhi.png" width="48" height="48" alt="最美壁纸"> | **[最美壁纸](plugins/ZMBZ.lpx)** `2026-12-25` `ZMBZ.lpx`<br>解锁会员，移除悬浮/横幅/轮播广告，去除首页专辑大图与入口六宫格，精简我的页面<br><sub>作者：西八,可莉</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FZMBZ.lpx) |
+| <img src="https://resource.wuyra.com/Icon/App_icon/120px/Weibo.png" width="48" height="48" alt="微博净化"> | **[微博净化](plugins/weibo.plugin)** `2026-12-25` `weibo.plugin`<br>微博APP信息流、广告净化，我的页活动卡片净化<br><sub>作者：西八,ddgksf2013</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fweibo.plugin) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/qingli.png" width="48" height="48" alt="B站链接跳轻哩"> | **[B站链接跳轻哩](plugins/qingli.plugin)** `2026-12-23` `qingli.plugin`<br>bilibili.com 视频/番剧/直播/UP主/专栏/动态链接自动跳转轻哩 LiLite<br><sub>作者：西八</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fqingli.plugin) |
+| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/09/38/eb09384f-838f-ec9e-e9f0-4c5cf415fc69/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg" width="48" height="48" alt="虎扑去广告"> | **[虎扑去广告](plugins/hupu.lpx)** `2026-12-22` `hupu.lpx`<br>由 LHC 的 Surge 模块转换：移除虎扑开屏/插屏广告、激励免广告弹窗、信息流广告位；清理「我的」页广告卡、推广九宫格与「评分插眼/播客订…<br><sub>作者：西八</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fhupu.lpx) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/meituan.png" width="48" height="48" alt="美团"> | **[美团](plugins/MT.lpx)** `2026-12-8 ` `MT.lpx`<br>过滤美团广告<br><sub>作者：西八,怎么肥事</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FMT.lpx) |
+| <img src="https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/Goofish.png" width="48" height="48" alt="闲鱼"> | **[闲鱼](plugins/xianyu.lpx)** `2026-12-8 ` `xianyu.lpx`<br>过滤闲鱼广告<br><sub>作者：RuCu6, ZenmoFeiShi, ishowshu, 可莉🅥</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fxianyu.lpx) |
+| <img src="https://raw.githubusercontent.com/TomCatXue/MyCookieCenter/refs/heads/main/icons/10086.jpg" width="48" height="48" alt="中国移动"> | **[中国移动](plugins/ChinaMobile.plugin)** `2026-12-05` `ChinaMobile.plugin`<br>净化开屏、首页轮播、专区横幅、钱包营销浮层与「我的」弹窗。<br><sub>作者：Yuheng0101, anker1209, ccyykk666, sooyaaabo; 轮播净化 TomCatXue</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FChinaMobile.plugin) |
+| <img src="https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/RevenueCat.png" width="48" height="48" alt="RevenueCat"> | **[RevenueCat](plugins/RevenueCat.lpx)** `2026-12-02` `RevenueCat.lpx`<br>RevenueCat系列解锁合集，在设置中选择需要使用的原作者脚本以使用此插件。<br><sub>作者：chxm1023, ddgksf2013, Guding88</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FRevenueCat.lpx) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/KuAn.png" width="48" height="48" alt="酷安"> | **[酷安](plugins/KuAn.lpx)** `2026-11-30` `KuAn.lpx`<br>过滤酷安广告<br><sub>作者：西八,FFDNS</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FKuAn.lpx) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/ddby.png" width="48" height="48" alt="蛋蛋不语"> | **[蛋蛋不语](plugins/dandanvip.lpx)** `2026-11-30` `dandanvip.lpx`<br>解锁蛋蛋不语VIP会员功能<br><sub>作者：Curtinp118,西八</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fdandanvip.lpx) |
+| <img src="https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/FenBi.png" width="48" height="48" alt="粉笔"> | **[粉笔](plugins/fenbi.lpx)** `2026-11-27` `fenbi.lpx`<br>过滤粉笔广告<br><sub>作者：可莉🅥, sooyaaabo</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Ffenbi.lpx) |
+| <img src="https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/iTunes.png" width="48" height="48" alt="iTunes"> | **[iTunes](plugins/iTunes.lpx)** `2026-11-02` `iTunes.lpx`<br>iTunes系列解锁合集，在设置中选择需要使用的原作者脚本以使用此插件。<br><sub>作者：chxm1023, ddgksf2013, Guding88</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FiTunes.lpx) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/tieba.png" width="48" height="48" alt="百度贴吧"> | **[百度贴吧](plugins/tieba.lpx)** `2026-10-31` `tieba.lpx`<br>过滤百度贴吧广告<br><sub>作者：西八,怎么肥事</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Ftieba.lpx) |
+| <img src="https://raw.githubusercontent.com/deezertidal/private/main/icons/fanqie.png" width="48" height="48" alt="番茄小说"> | **[番茄小说](plugins/fanqie.lpx)** `2026-10-30` `fanqie.lpx`<br>番茄小说去广告<br><sub>作者：zqzess,自有</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Ffanqie.lpx) |
+| <img src="https://raw.githubusercontent.com/fishdown/Icon/refs/heads/master/app/porn.png" width="48" height="48" alt="抓取m3u8地址并用播放器打开"> | **[抓取m3u8地址并用播放器打开](plugins/m3u8.lpx)** `2026-10-27` `m3u8.lpx`<br>自行添加hostname，为了防止频发通知，同一个视频连续打开第二次不会通知<br><sub>作者：鱼安fishdown,西八</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fm3u8.lpx) |
+| <img src="https://raw.githubusercontent.com/fishdown/Icon/refs/heads/master/app/one.png" width="48" height="48" alt="ONE.一个"> | **[ONE.一个](plugins/ONE.lpx)** `2026-10-23` `ONE.lpx`<br>解锁所有内容(包含点播付费),去除部分广告<br><sub>作者：联合国儿童基金会,ZenmoFeiShi</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FONE.lpx) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/KuAn.png" width="48" height="48" alt="酷安"> | **[酷安](plugins/KuAn.plugin)** `2026-10-22` `KuAn.plugin`<br>过滤酷安广告<br><sub>作者：西八,FFDNS</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FKuAn.plugin) |
+| <img src="https://raw.githubusercontent.com/mosenwoek/icons/refs/heads/main/yulanview.png" width="48" height="48" alt="增强预览插件脚本"> | **[增强预览插件脚本](plugins/raw-inline-preview.lpx)** `2026-10-20` `raw-inline-preview.lpx`<br>让浏览器直接渲染 lpx / plugin / snippet 文件，不触发下载（不限域名，自定义域名同样生效）<br><sub>作者：mosen,moyan</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fraw-inline-preview.lpx) |
+| <img src="https://github.com/Toperlock/Quantumult/raw/main/icon/Doraemon/Doraemon-1010.png" width="48" height="48" alt="App解锁合集"> | **[App解锁合集](plugins/App%20fuck.lpx)** `2026-10-16` `App fuck.lpx`<br>叮当猫系列解锁合集<br><sub>作者：自用,ddm1023</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FApp%2520fuck.lpx) |
+| <img src="#!system = iOS,iPadOS,macOS" width="48" height="48" alt="Documents"> | **[Documents](plugins/Documents.lpx)** `2026-10-11` `Documents.lpx`<br>解锁会员<br><sub>作者：西八,baby</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FDocuments.lpx) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/LocalDevVPN.png" width="48" height="48" alt="LocalDevVPN"> | **[LocalDevVPN](plugins/LocalDevVPN.lpx)** `2026-10-10` `LocalDevVPN.lpx`<br>为本机开发工具提供 LocalDevVPN 的 IPv4 回环机制：将发往 10.7.0.1 的数据包收进 TUN，交换源、目的 IP 后交回本…<br><sub>作者：西八</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FLocalDevVPN.lpx) |
+| <img src="https://he2o.vercel.app/Resource/Icon/baby.png" width="48" height="48" alt="联合国儿童基金会 𝕏"> | **[联合国儿童基金会 𝕏](plugins/Unlock-S.lpx)** `2026-10-05` `Unlock-S.lpx`<br>糖心Vlog、黑料网、鲍鱼盒子、幻宇星球等应用的相关学习探索<br><sub>作者：联合国儿童基金会,ZenmoFeiShi,聚合,黑料网,糖心Vlog</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FUnlock-S.lpx) |
+| <img src="https://raw.githubusercontent.com/ios151/-/main/haijiao.png" width="48" height="48" alt="海角视频"> | **[海角视频](plugins/haijiao.lpx)** `2026-10-05` `haijiao.lpx`<br>海角视频去除广告，解锁VIP<br><sub>作者：ios151 Rewrite</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fhaijiao.lpx) |
+| <img src="https://raw.githubusercontent.com/ios151/-/main/huanyu.png" width="48" height="48" alt="幻宇星球 VIP 解锁"> | **[幻宇星球 VIP 解锁](plugins/huanyu.lpx)** `2026-10-05` `huanyu.lpx`<br>解锁 VIP<br><sub>作者：ios151 Rewrite</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fhuanyu.lpx) |
+| <img src="https://txscript.pages.dev/tx/icon.png" width="48" height="48" alt="糖心Vlog"> | **[糖心Vlog](plugins/tangxinVlog.lpx)** `2026-10-05` `tangxinVlog.lpx`<br>糖心Vlog 解锁点播去除广告<br><sub>作者：自有</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FtangxinVlog.lpx) |
+| <img src="#!system = iOS,iPadOS,macOS" width="48" height="48" alt="黑料网净化"> | **[黑料网净化](plugins/heiliaowang.lpx)** `2026-10-04` `heiliaowang.lpx`<br>黑料纯享版，黑料不打烊，去恶心的开屏，首页各种乱七八糟的玩意。<br><sub>作者：ZenmoFeiShi</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fheiliaowang.lpx) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/baiyun.png" width="48" height="48" alt="白云天气"> | **[白云天气](plugins/BaiYun.lpx)** `2026-10-03` `BaiYun.lpx`<br>解锁订阅，App版本低于1.50，解锁后可正常更新版本<br><sub>作者：西八</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FBaiYun.lpx) |
+| <img src="https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png" width="48" height="48" alt="Block OTA update for iOS and iPadOS"> | **[Block OTA update for iOS and iPadOS](plugins/Block%20Update.lpx)** `2026-10-01` `Block Update.lpx`<br>屏蔽 iOS/iPadOS 系统更新，无 iPad 设备可在「主机名」添加「-mesu.apple.com」<br><sub>作者：自有,ConnersHua</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FBlock%2520Update.lpx) |
+| <img src="https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Available_1.png" width="48" height="48" alt="Node Detection Tool"> | **[Node Detection Tool](plugins/MediaCheck.lpx)** `2026-10-01` `MediaCheck.lpx`<br>适用于Loon的节点检测工具，可进行IP查询、多媒体检测等<br><sub>作者：Loon</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FMediaCheck.lpx) |
+| <img src="#!system = iOS,iPadOS,macOS" width="48" height="48" alt="红果短剧广告拦截"> | **[红果短剧广告拦截](plugins/hgdj.lpx)** `2026-10-01` `hgdj.lpx`<br>拦截红果短剧及字节系相关广告请求，同时直连内容服务器避免加载异常<br><sub>作者：自有</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fhgdj.lpx) |
+| <img src="https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png" width="48" height="48" alt="Skip Proxy And Real-IP Lists"> | **[Skip Proxy And Real-IP Lists](plugins/skip-proxy.lpx)** `2026-10-01` `skip-proxy.lpx`<br>跳过部分应用的代理检测<br><sub>作者：mieqq</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fskip-proxy.lpx) |
+| <img src="https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png" width="48" height="48" alt="Advertising"> | **[Advertising](plugins/Advertising.lpx)** `2026-10-0` `Advertising.lpx`<br>去广告<br><sub>作者：自有,ConnersHua</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FAdvertising.lpx) |
+| <img src="https://cdn.jsdelivr.net/gh/salem-2007/apple-cert-block@main/icon.png" width="48" height="48" alt="Apple证书屏蔽验证"> | **[Apple证书屏蔽验证](plugins/AntiRevoke.lpx)** `2026-9-30` `AntiRevoke.lpx`<br>精准屏蔽 Apple p12证书验证，让已过期证书能够继续使用<br><sub>作者：Salem</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FAntiRevoke.lpx) |
+| <img src="https:\/\/raw.githubusercontent.com\/lige47\/QuanX-icon-rule\/main\/icon\/03CNSoft\/niubizhushou.png" width="48" height="48" alt="NBPro去广告"> | **[NBPro去广告](plugins/NBPro.lpx)** `2026-9-30` `NBPro.lpx`<br>净化开屏、首页、我的及安装场景广告，保留签名、定位与应用降级等核心功能<br><sub>作者：ddgksf2013</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FNBPro.lpx) |
+| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/fa/d4/26fad417-aa4e-fa8c-c235-5780ad75a78e/AppIcon-0-0-2x_U007epad-0-6-0-0-85-220.png/167x167bb.png" width="48" height="48" alt="鲍鱼盒子"> | **[鲍鱼盒子](plugins/baoyuhezi.lpx)** `2026-9-30` `baoyuhezi.lpx`<br>鲍鱼盒子会员解锁;广告净化<br><sub>作者：知性,自有,频道,GieGie</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fbaoyuhezi.lpx) |
+| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/92/e6/3592e6f4-0b0b-f2e4-7968-7033b281e1f5/AppIcon-0-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg" width="48" height="48" alt="微信读书 · 防强更去广告"> | **[微信读书 · 防强更去广告](plugins/WeReadEnhance.lpx)** `2026-09-28` `WeReadEnhance.lpx`<br>净化微信读书界面，去除各类广告、弹窗及商业营销： • 去除书城横幅推广与轮播营销 (Banner) • 去除阅读器底部特惠推广浮层 (Tips)…<br><sub>作者：TomCatXue</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FWeReadEnhance.lpx) |
+| <img src="https://raw.githubusercontent.com/TomCatXue/MyCookieCenter/main/icons/yxds.png" width="48" height="48" alt="用心读书 · 体验优化与特权调试"> | **[用心读书 · 体验优化与特权调试](plugins/Parsingbook.lpx)** `2026-09-27` `Parsingbook.lpx`<br>适配用心读书 2.7.1 (v3) 与 2.6.3 (v2)：严格对齐 Swift 5 Codable 原生模型类型(state:Bool, d…<br><sub>作者：TomCatXue</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FParsingbook.lpx) |
+| <img src="https://avatars.githubusercontent.com/u/138953496?v=4" width="48" height="48" alt="CookieCenter · 统一凭据捕获与签到中心"> | **[CookieCenter · 统一凭据捕获与签到中心](plugins/CookieCenter.lpx)** `2026-09-19` `CookieCenter.lpx`<br>一站式中心：整合「微信读书」与「中国电信」全系业务（周三会员日双抽奖、权益商城幸运抽奖、营业厅等级话费秒杀、山西领福利）。代码层抓取与执行彻底分…<br><sub>作者：TomCatXue</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FCookieCenter.lpx) |
+| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/1f/ef/501feff3-9be3-e1d4-749e-437b2154085f/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg" width="48" height="48" alt="GitHub 星标推送时间"> | **[GitHub 星标推送时间](plugins/GitHubPushTime.lpx)** `2026-09-19` `GitHubPushTime.lpx`<br>在 GitHub App 星标列表语言后显示推送时间<br><sub>作者：TomCatXue</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FGitHubPushTime.lpx) |
+| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/02/dc/cb02dcb8-29aa-87c0-8d74-d4cc5644e79f/AppIcon-1x_U007emarketing-0-9-0-0-85-220-0.png/512x512bb.jpg" width="48" height="48" alt="QQ空间广告屏蔽"> | **[QQ空间广告屏蔽](plugins/QzoneAdBlock.lpx)** `2026-09-19` `QzoneAdBlock.lpx`<br>广告退散，空间清净<br><sub>作者：zqzess / TomCatXue</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FQzoneAdBlock.lpx) |
+| <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/e4/8c/2be48c55-7fae-22f0-f95d-8100f971a88b/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/400x400ia-75.webp" width="48" height="48" alt="探味闲置 𝕏"> | **[探味闲置 𝕏](plugins/twxz.lpx)** `2026-08-25` `twxz.lpx`<br>对 "真二手" 交易平台 深度学习探索;<br><sub>作者：自有</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Ftwxz.lpx) |
+| <img src="https://github.com/Toperlock/Quantumult/raw/main/icon/Doraemon/Doraemon-1063.png" width="48" height="48" alt="悟饭游戏厅"> | **[悟饭游戏厅](plugins/wfqw.lpx)** `2026-08-25` `wfqw.lpx`<br>悟饭游戏厅会员净化<br><sub>作者：自有</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fwfqw.lpx) |
+| <img src="https://yingzi-1251393964.cos.ap-shanghai.myqcloud.com/Static%2FImage%2FKuWoIcon.png" width="48" height="48" alt="酷我音乐"> | **[酷我音乐](plugins/kuwo.lpx)** `2026-05-15` `kuwo.lpx`<br>〔 酷我音乐 〕全功能破解<br><sub>作者：影子,添加定时任务账户</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fkuwo.lpx) |
+| <img src="https://raw.githubusercontent.com/Duncan588/LoonFakeNitro/main/assets/discord-translate.jpg" width="48" height="48" alt="Discord Translate"> | **[Discord Translate](plugins/Discord.Translate.plugin)** `` `Discord.Translate.plugin`<br>Discord 实时翻译 V1.20<br><sub>作者：DiscordLoon</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FDiscord.Translate.plugin) |
+| <img src="https://github.com/TAKAGIVEGETA/MyScripts/blob/main/lingoDuo/lingoDuo.png?raw=true" width="48" height="48" alt="Duolingo Max 解锁 增强版"> | **[Duolingo Max 解锁 增强版](plugins/Duolingo.lpx)** `` `Duolingo.lpx`<br>Duolingo iOS 版解锁 Max 会员，实现无限体力、去除广告、解锁视频通话等，支持经验加倍和自定义限时挑战时长<br><sub>作者：Takagivegeta</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FDuolingo.lpx) |
+
+## 分流
+
+> 4 个 · 点「安装」导入 Loon
+
+| 图标 | 名称 | 安装 |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub.png" width="48" height="48" alt="GitHub 规则集"> | **[GitHub 规则集](rules/GitHub.lsr)** `2026-12-25` `GitHub.lsr`<br>11 条域名规则，策略指向 GitHub 组<br><sub>远程规则集 · 一键订阅</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Frules%2FGitHub.lsr) |
+| <img src="https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png" width="48" height="48" alt="AI 规则"> | **[AI 规则](rules/AI.list)** `2026-05-31` `AI.list`<br>海外 AI 服务分流规则集<br><sub>远程规则集 · 一键订阅</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Frules%2FAI.list) |
+| <img src="https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png" width="48" height="48" alt="Apple Intelligence"> | **[Apple Intelligence](rules/AppleIntelligence.list)** `` `AppleIntelligence.list`<br>Apple Intelligence 相关域名规则集<br><sub>远程规则集 · 一键订阅</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Frules%2FAppleIntelligence.list) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/dandanbuyu.png" width="48" height="48" alt="蛋蛋不语"> | **[蛋蛋不语](rules/dandan.list)** `` `dandan.list`<br>蛋蛋不语相关域名规则集<br><sub>远程规则集 · 一键订阅</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Frules%2Fdandan.list) |
+
+---
 
 > [!WARNING]
-> 
-> **禁止Fork! 禁止Fork! 禁止Fork!**
+> 禁止 Fork。 本仓库仅供本人学习、测试和研究使用，不保证实时更新与兼容性；内容多来源于网络收集整理，已注明原作者，如有侵权请联系删除。禁止在境内平台公开传播及用于商业或非法用途。转载须保留原作者署名并遵守 [CC BY-NC-SA 4.0](LICENSE)。
 
-本仓库内容为 [Loon仓库（公开）](https://github.com/huangQAQ98/Loon) 中可对外公开发布的部分，其余内容仍保持私有。
- 
-本仓库内容不保证实时更新，亦不确保兼容性或适用性，请使用者根据自身需求谨慎考虑、酌情使用。
-
-本仓库内容仅供本人使用，可能不适用于他人环境。如您有使用需求，请自行调试、修改，谨慎操作。
-
-建议使用更及时、更完善、更全面的 [**可莉仓库**](https://github.com/luestr/ProxyResource/blob/main/README.md) 和 [**可莉插件中心**](https://hub.kelee.one) 。
-
-![Alt](https://repobeats.axiom.co/api/embed/a9fbcbd9237e2bdd00585d66ef6fdafd5300ef1f.svg "Repobeats analytics image")
-
-
-## 使用声明
-
-> [!CAUTION]
-> 
-> - 禁止在中华人民共和国境内平台公开传播本仓库内容以及将其用于任何商业或非法用途！如有发现，请向平台举报！
-
-> [!IMPORTANT]
-> 
-> - 本仓库的大部分内容均来源于网络的收集、整理与维护，并已注明原作者及内容的原始来源。文件内容可能仍存在错误或遗漏，欢迎指出并反馈。
-> 
-> - 仓库内引用的资源均保留了原作者署名信息，在此感谢各位原作者。尊重每一位原作者和原创者的劳动成果。如果您认为本仓库中的内容侵犯了您的版权或其他合法权益，请及时联系以进行删除或修改。
-> 
-> - 本仓库内的所有内容仅供个人学习、测试和研究使用，严禁用于商业用途或非法目的。仓库中的资源不作任何合法性、准确性、完整性或有效性的保证，使用者应自行评估并承担相应风险。对于由使用本仓库内容引起的任何损失或损害，作者概不负责。
-> 
-> - 本仓库内的所有资源禁止在任何社交媒体、自媒体平台及其他公共场合进行任何形式的转载、发布、传播或分享。感谢您的理解与配合。
-> 
-> - 本人对任何脚本相关问题概不负责，包括但不限于因脚本错误或使用不当导致的损失或损害。使用者应自行评估和承担相关风险，使用前请谨慎考虑。
-> 
-> - 任何以任何方式查看本仓库或直接或间接使用本仓库内容的用户，均应仔细阅读此声明。作者保留随时修改或补充本使用声明的权利。任何修改一旦发布，即时生效。使用或复制任何相关脚本或规则即视为您已接受此使用声明的所有条款。如有任何异议，请立即停止使用。
-> 
-> - 转载时你需要保留原作者署名信息，且遵守本仓库的 [CC BY-NC-SA 4.0](LICENSE) 许可协议。
-> 
->   > **您必须在下载后的 24 小时内从计算机或手机中完全删除以上内容。**
-> 
->   > **您使用或者复制了本仓库的任何脚本，则视为`已接受`此声明，请仔细阅读。**
-
-
-##推荐配置模板
-
-### 配置文件导入（点击跳转）<br>
-
-- [恩秀配置文件](https://www.nsloon.com/openloon/import?sub=https://raw.githubusercontent.com/sooyaaabo/LoonLab/main/Config/LoonConfig_iOS.lcf)
-
-### 配置文件链接（手动复制）<br>
-
-- [恩秀配置文件](https://raw.githubusercontent.com/sooyaaabo/LoonLab/main/Config/LoonConfig_iOS.lcf)
-
-
-
-## 插件列表
-
-> [!NOTE]
-> 访问 [Loon插件仓库](https://loonlab.103516.xyz/Plugin/)，获取最新的 Loon 插件，点击插件卡片即可快速跳转安装。
->
-> 列表中所有插件可直接点击链接一键添加，自动跳转至 Loon，无需复制链接手动添加。
->
-> 如果插件提示“**Loon的版本过旧，插件功能受限。**”，请自行前往 App Store 进行软件更新。
-
-
-## 配置说明
-
-- **DNS 优化**：加密 DNS + 域名分流
-- **策略组**：手动选择 + 自动测速
-- **远程规则**：17 条分类订阅
-- **广告拦截**：自动过滤广告请求
-- **插件扩展**：签到 / 解锁 / 增强功能
-
-## 鸣谢
-### 特别致谢
-<div style="overflow-x: auto;">
-    <table width="100%" height="100%" style="white-space: nowrap;">
-        <tr>
-            <td colspan="4" align="center">
-                <b>作者（按 GitHub 用户名字母顺序排序）</b>
-            </td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/001ProMax"><em>@001ProMax</em></a></td>
-            <td width="200px"><a href="https://github.com/217heidai"><em>@217heidai</em></a></td>
-            <td width="200px"><a href="https://github.com/anker1209"><em>@anker1209</em></a></td>
-            <td width="200px"><a href="https://github.com/anyehttp"><em>@anyehttp</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/app2smile"><em>@app2smile</em></a></td>
-            <td width="200px"><a href="https://github.com/blackmatrix7"><em>@blackmatrix7</em></a></td>
-            <td width="200px"><a href="https://github.com/chavyleung"><em>@chavyleung</em></a></td>
-            <td width="200px"><a href="https://github.com/ChinaTelecomOperators"><em>@ChinaTelecomOperators</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/Choler"><em>@Choler</em></a></td>
-            <td width="200px"><a href="https://github.com/chxm1023"><em>@chxm1023</em></a></td>
-            <td width="200px"><a href="https://github.com/CKYB"><em>@CKYB</em></a></td>
-            <td width="200px"><a href="https://github.com/ClydeTime"><em>@ClydeTime</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/curtinp118"><em>@curtinp118</em></a></td>
-            <td width="200px"><a href="https://github.com/dcpengx"><em>@dcpengx</em></a></td>
-            <td width="200px"><a href="https://github.com/ddgksf2013"><em>@ddgksf2013</em></a></td>
-            <td width="200px"><a href="https://github.com/fangkuia"><em>@fangkuia</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/fmz200"><em>@fmz200</em></a></td>
-            <td width="200px"><a href="https://github.com/FoKit"><em>@FoKit</em></a></td>
-            <td width="200px"><a href="https://github.com/githubdulong"><em>@githubdulong</em></a></td>
-            <td width="200px"><a href="https://github.com/GoodHolidays"><em>@GoodHolidays</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/Guding88"><em>@Guding88</em></a></td>
-            <td width="200px"><a href="https://github.com/hfg-gmuend"><em>@hfg-gmuend</em></a></td>
-            <td width="200px"><a href="https://github.com/huskydsb"><em>@huskydsb</em></a></td>
-            <td width="200px"><a href="https://github.com/I-am-R-E"><em>@I-am-R-E</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/iniwex5"><em>@iniwex5</em></a></td>
-            <td width="200px"><a href="https://github.com/kelv1n1n"><em>@kelv1n1n</em></a></td>
-            <td width="200px"><a href="https://github.com/Keywos"><em>@Keywos</em></a></td>
-            <td width="200px"><a href="https://github.com/kokoryh"><em>@kokoryh</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/KOP-XIAO"><em>@KOP-XIAO</em></a></td>
-            <td width="200px"><a href="https://github.com/limbopro"><em>@limbopro</em></a></td>
-            <td width="200px"><a href="https://github.com/luestr"><em>@luestr</em></a></td>
-            <td width="200px"><a href="https://github.com/Maasea"><em>@Maasea</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/Marol62926"><em>@Marol62926</em></a></td>
-            <td width="200px"><a href="https://github.com/meichiny"><em>@meichiny</em></a></td>
-            <td width="200px"><a href="https://github.com/mieqq"><em>@mieqq</em></a></td>
-            <td width="200px"><a href="https://github.com/mist-whisper"><em>@mist-whisper</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/mw418"><em>@mw418</em></a></td>
-            <td width="200px"><a href="https://github.com/neishe321"><em>@neishe321</em></a></td>
-            <td width="200px"><a href="https://github.com/NobyDa"><em>@NobyDa</em></a></td>
-            <td width="200px"><a href="https://github.com/Peng-YM"><em>@Peng-YM</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/Repcz"><em>@Repcz</em></a></td>
-            <td width="200px"><a href="https://github.com/RuCu6"><em>@RuCu6</em></a></td>
-            <td width="200px"><a href="https://github.com/Sliverkiss"><em>@Sliverkiss</em></a></td>
-            <td width="200px"><a href="https://github.com/suiyuran"><em>@suiyuran</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/VirgilClyne"><em>@VirgilClyne</em></a></td>
-            <td width="200px"><a href="https://github.com/wf021325"><em>@wf021325</em></a></td>
-            <td width="200px"><a href="https://github.com/xream"><em>@xream</em></a></td>
-            <td width="200px"><a href="https://github.com/Yswag"><em>@Yswag</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/Yu9191"><em>@Yu9191</em></a></td>
-            <td width="200px"><a href="https://github.com/Yuheng0101"><em>@Yuheng0101</em></a></td>
-            <td width="200px"><a href="https://github.com/ZenmoFeiShi"><em>@ZenmoFeiShi</em></a></td>
-            <td width="200px"><a href="https://github.com/zirawell"><em>@zirawell</em></a></td>
-        </tr>
-        <tr>
-            <td width="200px"><a href="https://github.com/zmqcherish"><em>@zmqcherish</em></a></td>
-            <td width="200px"><a href="https://github.com/zZPiglet"><em>@zZPiglet</em></a></td>
-            <td width="200px"></td>
-            <td width="200px"></td>
-        </tr>
-    </table>
-</div>
-### 第三方规则仓库
-
-- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) - 提供主要分流规则
-- [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) - GeoIP 数据库
-- [Masaiki/GeoIP2-CN](https://gitlab.com/Masaiki/GeoIP2-CN) - 中国 GeoIP 数据库
-
-### 分流图标
-
-- [Koolson/Qure](https://github.com/Koolson/Qure) - 策略组图标
-- [Orz-3/mini](https://github.com/Orz-3/mini) - 分流图标
-- [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts) - 图标资源
-
-
-
+<p align="center"><sub>点「安装」即可唤起 Loon 导入主配置、插件和分流。文件清单以本仓库为准。</sub></p>
