@@ -1,138 +1,306 @@
 {
-    "name": "西八图标库",
-    "description": "自制图标包丨更新时间：2026.11.30",
-    "icons": [
-        {
-            "name": "LocalDevVPN",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/LocalDevVPN.png"
-        },
-        {
-            "name": "LocalDevVPN",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/dev-loopback.png"
-        },
-        {
-            "name": "蛋蛋不语",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/dandanbuyu.png"             
-        },
-        {
-            "name": "蛋蛋不语",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/ddby.png"    
-        },
-        {
-            "name": "中国农业银行",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/nonghang.png"        
-        },
-        {
-            "name": "酷安",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/KuAn.png"        
-        },
-        {
-            "name": "白云",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/baiyun.png"    
-        },
-        {
-            "name": "one",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/one.png"    
-        },
-        {
-            "name": "美团",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/meituan.png"  
-        },
-        {
-            "name": "贴吧",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/tieba.png"         
-        },
-        {
-            "name": "中国石油",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/zhongshiyou.png"         
-        },
-        {
-            "name": "中国石化",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/zhongshihua.png"         
-        },
-        {
-            "name": "海角视频",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/haijiao.png"        
-        },
-        {
-            "name": "妻友",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/qiyou.png"        
-        },
-        {
-            "name": "幻宇",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/huanyu.png"        
-        },
-        {
-            "name": "黄果",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/huangguo.png"        
-        },
-        {
-            "name": "黄果短剧",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/huangguo1.png"        
-        },
-        {
-            "name": "insav",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/insav.png"        
-        },
-        {
-            "name": "javhd",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/javhd.png"        
-        },
-        {
-            "name": "洛丽塔",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/luolita.png"        
-        },
-        {
-            "name": "porntube",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/porntube.png"        
-        },
-        {
-            "name": "妻社",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/qishe.png"        
-        },
-        {
-            "name": "加藤视频",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/jt.png"        
-        },
-        {
-            "name": "海角视频1",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/haijiao1.png"        
-        },
-        {
-            "name": "pear",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/pear.png"             
-        },
-        {
-            "name": "糖心",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/tangxi.png"           
-        },
-        {
-            "name": "鲍鱼",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/baoyu.png"            
-        },
-        {
-            "name": "黑料网",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/heiliao.png"            
-        },
-        {
-            "name": "黑料网",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/heiliao1.png"              
-        },
-        {
-            "name": "NBPro",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/NBPro.png"                  
-        },
-        {
-            "name": "轻哩",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/qingli.png"     
-        },
-        {
-            "name": "Muse",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/Muse.png"
-        },
-        {
-            "name": "Tailscale",
-            "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/Tailscale.png"
-        }
-    ]
+  "name": "西八图标库",
+  "description": "自制图标包丨更新时间：2026.11.30",
+  "icons": [
+    {
+      "name": "LocalDevVPN",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/LocalDevVPN.png"
+    },
+    {
+      "name": "LocalDevVPN",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/dev-loopback.png"
+    },
+    {
+      "name": "蛋蛋不语",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/dandanbuyu.png"
+    },
+    {
+      "name": "蛋蛋不语",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/ddby.png"
+    },
+    {
+      "name": "中国农业银行",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/nonghang.png"
+    },
+    {
+      "name": "酷安",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/KuAn.png"
+    },
+    {
+      "name": "白云",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/baiyun.png"
+    },
+    {
+      "name": "one",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/one.png"
+    },
+    {
+      "name": "美团",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/meituan.png"
+    },
+    {
+      "name": "贴吧",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/tieba.png"
+    },
+    {
+      "name": "中国石油",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/zhongshiyou.png"
+    },
+    {
+      "name": "中国石化",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/zhongshihua.png"
+    },
+    {
+      "name": "海角视频",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/haijiao.png"
+    },
+    {
+      "name": "妻友",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/qiyou.png"
+    },
+    {
+      "name": "幻宇",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/huanyu.png"
+    },
+    {
+      "name": "黄果",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/huangguo.png"
+    },
+    {
+      "name": "黄果短剧",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/huangguo1.png"
+    },
+    {
+      "name": "insav",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/insav.png"
+    },
+    {
+      "name": "javhd",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/javhd.png"
+    },
+    {
+      "name": "洛丽塔",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/luolita.png"
+    },
+    {
+      "name": "porntube",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/porntube.png"
+    },
+    {
+      "name": "妻社",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/qishe.png"
+    },
+    {
+      "name": "加藤视频",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/jt.png"
+    },
+    {
+      "name": "海角视频1",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/haijiao1.png"
+    },
+    {
+      "name": "pear",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/pear.png"
+    },
+    {
+      "name": "糖心",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/tangxi.png"
+    },
+    {
+      "name": "鲍鱼",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/baoyu.png"
+    },
+    {
+      "name": "黑料网",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/heiliao.png"
+    },
+    {
+      "name": "黑料网",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/heiliao1.png"
+    },
+    {
+      "name": "NBPro",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/NBPro.png"
+    },
+    {
+      "name": "轻哩",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/qingli.png"
+    },
+    {
+      "name": "Muse",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/Muse.png"
+    },
+    {
+      "name": "Tailscale",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/Tailscale.png"
+    },
+    {
+      "name": "AI 规则",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/AI.png"
+    },
+    {
+      "name": "Apple证书屏蔽验证",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/AntiRevoke.png"
+    },
+    {
+      "name": "App解锁合集",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/App20fuck.png"
+    },
+    {
+      "name": "Block OTA update for iOS and iPadOS",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Block20Update.png"
+    },
+    {
+      "name": "彩云天气Pro",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/CaiYun.png"
+    },
+    {
+      "name": "中国移动",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/ChinaMobile.jpg"
+    },
+    {
+      "name": "CookieCenter · 统一凭据捕获与签到中心",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/CookieCenter.png"
+    },
+    {
+      "name": "Discord Translate",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Discord.Translate.jpg"
+    },
+    {
+      "name": "Documents",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Documents.jpg"
+    },
+    {
+      "name": "Duolingo Max 解锁 增强版",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Duolingo.png"
+    },
+    {
+      "name": "公考雷达",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/GKLD.png"
+    },
+    {
+      "name": "GitHub 规则集",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/GitHub.png"
+    },
+    {
+      "name": "GitHub 星标推送时间",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/GitHubPushTime.jpg"
+    },
+    {
+      "name": "京东",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/JD.png"
+    },
+    {
+      "name": "酷我音乐",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/KuWo.png"
+    },
+    {
+      "name": "主配置",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Loon.jpg"
+    },
+    {
+      "name": "Node Detection Tool",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/MediaCheck.png"
+    },
+    {
+      "name": "ONE.一个",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/ONE.png"
+    },
+    {
+      "name": "拼多多",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/PDD.png"
+    },
+    {
+      "name": "用心读书 · 体验优化与特权调试",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Parsingbook.jpg"
+    },
+    {
+      "name": "QQ空间广告屏蔽",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/QzoneAdBlock.jpg"
+    },
+    {
+      "name": "RevenueCat",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/RevenueCat.png"
+    },
+    {
+      "name": "什么值得买",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/SMZDM.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Telegram.png"
+    },
+    {
+      "name": "联合国儿童基金会 𝕏",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Unlock-S.png"
+    },
+    {
+      "name": "微信读书 · 防强更去广告",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/WeReadEnhance.jpg"
+    },
+    {
+      "name": "微博",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Weibo.png"
+    },
+    {
+      "name": "最美壁纸",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/ZMBZ.png"
+    },
+    {
+      "name": "鲍鱼盒子",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/baoyuhezi.jpg"
+    },
+    {
+      "name": "番茄小说",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/fanqie.png"
+    },
+    {
+      "name": "粉笔",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/fenbi.png"
+    },
+    {
+      "name": "红果短剧广告拦截",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/hgdj.jpg"
+    },
+    {
+      "name": "虎扑去广告",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/hupu.jpg"
+    },
+    {
+      "name": "iTunes",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/iTunes.png"
+    },
+    {
+      "name": "酷我音乐",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/kuwo.png"
+    },
+    {
+      "name": "抓取m3u8地址并用播放器打开",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/m3u8.png"
+    },
+    {
+      "name": "增强预览插件脚本",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/raw-inline-preview.png"
+    },
+    {
+      "name": "糖心Vlog",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/tangxinVlog.png"
+    },
+    {
+      "name": "探味闲置 𝕏",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/twxz.jpg"
+    },
+    {
+      "name": "微博净化",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/weibo.png"
+    },
+    {
+      "name": "悟饭游戏厅",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/wfqw.png"
+    },
+    {
+      "name": "闲鱼",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/xianyu.png"
+    }
+  ]
 }
