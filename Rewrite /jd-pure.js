@@ -313,6 +313,10 @@ try {
       if (!tn) continue;
       if (tn.logisticsInfo) delete tn.logisticsInfo;
       if (Array.isArray(tn.cardList)) tn.cardList = tn.cardList.filter(c => !JSON.stringify(c).includes("盲盒"));
+      // 2026-12-26 我的页新年购物季横幅(bigSaleFloor)与提醒条(cardList/cardListStatic推广条)
+      if (tn.bigSaleFloor) delete tn.bigSaleFloor;
+      if (Array.isArray(tn.cardList)) tn.cardList = [];
+      if (Array.isArray(tn.cardListStatic)) tn.cardListStatic = [];
     }
   }
   if (url.includes("functionId=welcomeHome")) {
