@@ -327,11 +327,16 @@ try {
     delete obj.searchIcon; delete obj.topRightAd; delete obj.rightTopAd;
     if (Array.isArray(obj?.floorList)) {
       obj.floorList.forEach(f => { f.rightCornerImg = ""; });
-      obj.floorList = obj.floorList.filter(f => !/领60元优惠|学生专区|礼遇季|品质生活|直播低价|爆品好价|新年购物季|黑色星期五/.test(JSON.stringify(f)));
+      // 只过滤 hybrid 营销楼层，dynamicIcon 图标栏(含秒杀)绝不动；新年购物季=p promo-banner楼层，学生专区文案为学生专享/学生试用权益
+      obj.floorList = obj.floorList.filter(f => {
+        if (f?.type !== "hybrid") return true;
+        const sf = f?.content?.subFloors || [];
+        if (sf.some(x => x?.businessType === "promo-banner")) return false;
+        return !/领60元优惠|学生专区|学生专享|学生试用|礼遇季|品质生活|直播低价|爆品好价|新年购物季/.test(JSON.stringify(f));
+      });
     }
   }
   if (url.includes("functionId=getTabHomeInfo")) walk(obj);
-  if (url.includes("functionId=welcomeHome")) { const kw=/学生专区|品质生活|直播低价|新年购物季/; const w2=(x)=>{ if(Array.isArray(x)){ for(let i=x.length-1;i>=0;i--){ const v=x[i]; const t=v&&typeof v==="object"?String(v.title||v.name||v.floorName||v.type||""):""; if(kw.test(t)){x.splice(i,1);continue;} w2(v);} } else if(x&&typeof x==="object"){ for(const k of Object.keys(x)) w2(x[k]); } }; w2(obj); }
 } catch (e) {}
 
 $done({ body: JSON.stringify(obj) });
