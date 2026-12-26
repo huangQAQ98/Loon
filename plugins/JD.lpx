@@ -1,5 +1,5 @@
 #!name = 京东
-#!desc = 去广告净化：我的页去盲盒条/等待收货条，首页去新品/外卖角标/右上角广告/学生专区/品质生活/直播低价模块，商品详情比价
+#!desc = 去广告净化：我的页去盲盒条/等待收货条/新年购物季横幅/信誉提醒条，首页去新品/外卖角标/右上角广告/学生专区/品质生活/直播低价模块，商品详情比价
 #!openUrl = https://apps.apple.com/app/id414245413
 #!author = 西八[https://github.com/huangQAQ98/Loon],小白脸,githubdulong[https://github.com/githubdulong/Script],RuCu6[https://github.com/RuCu6],Maasea[https://github.com/Maasea/sgmodule]
 #!tag = 去广告, 界面净化, 比价
@@ -7,7 +7,7 @@
 #!icon = https://rucu6.pages.dev/Icons/app/jingdong.png
 #!system = iOS,iPadOS
 #!loon_version = 3.5.1(978)
-#!date = 2026-12-25
+#!date = 2026-12-26
 
 [Argument]
 Capture=switch, false, true, tag=账号捕获, desc=慢慢买 Cookies 捕获开关
