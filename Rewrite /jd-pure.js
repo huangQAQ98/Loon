@@ -325,6 +325,17 @@ try {
       for (const t of obj.multipleTabs.content.data) { delete t.searchWordImg; delete t.ildlottieUrl; delete t.labelNormal; delete t.labelDark; delete t.labelDeep; t.keepLabel = 0; }
     }
     delete obj.searchIcon; delete obj.topRightAd; delete obj.rightTopAd;
+    // 2026-12-27 首页右上角轮播: multipleTabs rightCorner + 各楼层 banners/outBanner(bannerPos=right)
+    if (obj?.multipleTabs) { obj.multipleTabs.rightCornerImg = ""; obj.multipleTabs.rightCorner = ""; obj.multipleTabs.rightCornerColor = ""; }
+    const clearBanners = x => {
+      if (Array.isArray(x)) x.forEach(clearBanners);
+      else if (x && typeof x === "object") {
+        if (Array.isArray(x.banners)) x.banners = [];
+        if (x.outBanner) delete x.outBanner;
+        Object.values(x).forEach(clearBanners);
+      }
+    };
+    clearBanners(obj?.floorList);
     if (Array.isArray(obj?.floorList)) {
       obj.floorList.forEach(f => { f.rightCornerImg = ""; });
       // 只过滤 hybrid 营销楼层，dynamicIcon 图标栏(含秒杀)绝不动；新年购物季=p promo-banner楼层，学生专区文案为学生专享/学生试用权益
