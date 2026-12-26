@@ -301,6 +301,10 @@
     {
       "name": "闲鱼",
       "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/xianyu.png"
+    },
+    {
+      "name": "Apple",
+      "url": "https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/Apple.png"
     }
   ]
 }
