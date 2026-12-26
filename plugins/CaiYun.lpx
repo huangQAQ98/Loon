@@ -1,0 +1,28 @@
+#!name = 彩云天气
+#!desc = 去除彩云天气广告：首页/我的页弹窗与推广、会员横幅、工具箱模块、底栏小助手入口、消息红色角标，保留 VIP 卡片与更多服务
+#!openUrl = https://apps.apple.com/app/id1067198688
+#!author = 西八[https://github.com/huangQAQ98/Loon], 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
+#!tag = 去广告, 界面净化
+#!homepage = https://github.com/huangQAQ98/Loon
+#!icon = https://raw.githubusercontent.com/sooyaaabo/IconLibrary/main/App/ColorfulCloudsWeatherPro.png
+#!system = iOS,iPadOS
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-26
+
+[Rule]
+DOMAIN, ad.cyapi.cn, REJECT
+
+[Rewrite]
+# 弹窗/推广配置（首页、我的页、服务页）
+response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/config\/cypage\//i then response.json.jq(".popups=[] | .actions=[] | .results=[]")
+# 活动横幅与底栏小助手（aichat tabbar），保留指数入口
+response if ${url} ~= /^https:\/\/(wrapper\.cyapi\.cn|api\.caiyunapp\.com|cdn-w\.caiyunapp\.com)\/v1\/activity/i then response.json.jq(".activities |= map(select(.index_name != null))")
+# 工具箱模块
+response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/operation\/features/i then response.json.jq(".data=[]")
+# 消息红色角标清零
+response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/notification\/message_center/i then response.json.jq(".unread_count=0")
+# 首页广告卡片位
+response if ${url} ~= /^https:\/\/starplucker\.cyapi\.cn\/v3\/config(?:\?|$)/i then response.json.jq(".pic_page_card_orders |= map(select(.name | startswith(\"AD\") | not))")
+
+[MitM]
+hostname = starplucker.cyapi.cn, wrapper.cyapi.cn, api.caiyunapp.com, cdn-w.caiyunapp.com, ad.cyapi.cn
