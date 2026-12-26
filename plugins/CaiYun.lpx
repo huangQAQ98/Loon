@@ -1,5 +1,5 @@
-#!name = 彩云天气
-#!desc = 去除彩云天气广告：首页/我的页弹窗与推广、会员横幅、完善资料领SVIP胶囊、奖励计划卡片、工具箱模块、底栏小助手入口、消息红色角标，保留 VIP 卡片与更多服务
+#!name = 彩云天气Pro
+#!desc = 去除彩云天气Pro广告：首页/我的页弹窗与推广、会员横幅、完善资料领SVIP胶囊、奖励计划卡片、工具箱模块、底栏小助手入口、消息红色角标，保留 VIP 卡片与更多服务
 #!openUrl = https://apps.apple.com/app/id1067198688
 #!author = 西八[https://github.com/huangQAQ98/Loon], 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
 #!tag = 去广告, 界面净化
