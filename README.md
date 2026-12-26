@@ -1,29 +1,21 @@
 <p align="center"><img src="assets/banner.svg" alt="Loon 仓库导航" width="100%"></p>
 
 <p align="center">
-  <a href="#主配置"><img src="https://img.shields.io/badge/主配置-1-007AFF?style=for-the-badge" alt="主配置 1"></a>
   <a href="#插件"><img src="https://img.shields.io/badge/插件-53-lightgrey?style=for-the-badge" alt="插件 53"></a>
-  <a href="#图标库"><img src="https://img.shields.io/badge/图标库-76-lightgrey?style=for-the-badge" alt="图标库 76"></a>
   <a href="#分流"><img src="https://img.shields.io/badge/分流-4-lightgrey?style=for-the-badge" alt="分流 4"></a>
+  <a href="#图标库"><img src="https://img.shields.io/badge/图标库-76-lightgrey?style=for-the-badge" alt="图标库 76"></a>
+  <a href="#主配置"><img src="https://img.shields.io/badge/主配置-1-007AFF?style=for-the-badge" alt="主配置 1"></a>
 </p>
 
 > 插件和分流一站找齐，点「安装」唤起 Loon 导入。共 58 个文件。找插件用浏览器 Ctrl+F。
 
 ## 最近更新
 
-| 图标 | 名称 | 安装 |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/CaiYun.png" width="48" height="48" alt="彩云天气Pro"> | **[彩云天气Pro](plugins/CaiYun.lpx)** `2026-12-26` `CaiYun.lpx`<br>去除彩云天气Pro广告：首页/我的页弹窗与推广、会员横幅、完善资料领SVIP胶囊、奖励计划卡片、工具箱模块、底栏小助手入口、消息红色角标，保留 …<br><sub>作者：西八, 可莉🅥</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FCaiYun.lpx) |
-| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/GKLD.png" width="48" height="48" alt="公考雷达"> | **[公考雷达](plugins/GKLD.lpx)** `2026-12-25` `GKLD.lpx`<br>合并版：去开屏/弹窗/浮窗/角标/横条广告（Hey公考雷达 v5）+ 星钻会员解锁（gkld）+ 拦截友盟与上报；「我的」页横幅往下全删，只留头…<br><sub>作者：西八去广告脚本 by Hey-sayiwanna，会员脚本 by xiaomaoJT）</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FGKLD.lpx) |
-| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/JD.png" width="48" height="48" alt="京东"> | **[京东](plugins/JD.lpx)** `2026-12-25` `JD.lpx`<br>去广告净化：我的页去盲盒条/等待收货条，首页去新品/外卖角标/右上角广告/学生专区/品质生活/直播低价模块，商品详情比价<br><sub>作者：西八,小白脸,githubdulong,RuCu6,Maasea</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FJD.lpx) |
-| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/KuWo.png" width="48" height="48" alt="酷我音乐"> | **[酷我音乐](plugins/KuWo.lpx)** `2026-12-25` `KuWo.lpx`<br>过滤酷我音乐广告，去除首页用户信息行、推荐卡片排与年度听歌报告横幅，解锁会员功能。 使用前请在BoxJS中添加订阅https://raw.git…<br><sub>作者：西八, 可莉🅥, Yuheng0101</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FKuWo.lpx) |
-| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/PDD.png" width="48" height="48" alt="拼多多"> | **[拼多多](plugins/PDD.lpx)** `2026-12-25` `PDD.lpx`<br>去广告净化（基于 Hey拼多多 v19）：去除开屏/弹窗广告，精简首页、商品页和个人中心；底栏「多多视频」可通过插件开关控制显示（默认显示，关掉…<br><sub>作者：西八,Hey-sayiwanna</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FPDD.lpx) |
-
-## 主配置
-
-| 图标 | 名称 | 导入 |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Loon.jpg" width="48" height="48" alt="主配置"> | **[Loon 主配置](profile/Loon.conf)** `2026-12-26` `Loon.conf`<br>同步自本人手机当前配置：GitHub/Muse/YouTube/Twitter/Telegram 策略组 + 地区时延优选 + 兜底，远程分流规则与插件列表齐全<br><sub>机场订阅与 MITM 证书已脱敏，导入后请自行填写订阅并生成证书</sub> | [![导入](https://img.shields.io/badge/导入-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fprofile%2FLoon.conf) |
+- **2026-12-26** 京东：去除我的页新年购物季横幅与信誉提醒条
+- **2026-12-26** 彩云天气Pro：新增插件，去除弹窗推广、会员横幅、工具箱、底栏小助手与红色角标
+- **2026-12-26** 仓库首页按导航版式重做，图标全部本地化，图标库更新至 76 个
+- **2026-12-25** 公考雷达：合并版更新，我的页横幅往下全删
+- **2026-12-25** 京东/酷我/拼多多/微博/什么值得买等插件净化更新
 
 ## 插件
 
@@ -35,7 +27,7 @@
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/CaiYun.png" width="48" height="48" alt="彩云天气Pro"> | **[彩云天气Pro](plugins/CaiYun.lpx)** `2026-12-26` `CaiYun.lpx`<br>去除彩云天气Pro广告：首页/我的页弹窗与推广、会员横幅、完善资料领SVIP胶囊、奖励计划卡片、工具箱模块、底栏小助手入口、消息红色角标，保留 …<br><sub>作者：西八, 可莉🅥</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FCaiYun.lpx) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/GKLD.png" width="48" height="48" alt="公考雷达"> | **[公考雷达](plugins/GKLD.lpx)** `2026-12-25` `GKLD.lpx`<br>合并版：去开屏/弹窗/浮窗/角标/横条广告（Hey公考雷达 v5）+ 星钻会员解锁（gkld）+ 拦截友盟与上报；「我的」页横幅往下全删，只留头…<br><sub>作者：西八去广告脚本 by Hey-sayiwanna，会员脚本 by xiaomaoJT）</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FGKLD.lpx) |
-| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/JD.png" width="48" height="48" alt="京东"> | **[京东](plugins/JD.lpx)** `2026-12-25` `JD.lpx`<br>去广告净化：我的页去盲盒条/等待收货条，首页去新品/外卖角标/右上角广告/学生专区/品质生活/直播低价模块，商品详情比价<br><sub>作者：西八,小白脸,githubdulong,RuCu6,Maasea</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FJD.lpx) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/JD.png" width="48" height="48" alt="京东"> | **[京东](plugins/JD.lpx)** `2026-12-26` `JD.lpx`<br>去广告净化：我的页去盲盒条/等待收货条/新年购物季横幅/信誉提醒条，首页去新品/外卖角标/右上角广告/学生专区/品质生活/直播低价模块，商品详情比价，首页去新品/外卖角标/右上角广告/学生专区/品质生活/直播低价模块，商品详情比价<br><sub>作者：西八,小白脸,githubdulong,RuCu6,Maasea</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FJD.lpx) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/KuWo.png" width="48" height="48" alt="酷我音乐"> | **[酷我音乐](plugins/KuWo.lpx)** `2026-12-25` `KuWo.lpx`<br>过滤酷我音乐广告，去除首页用户信息行、推荐卡片排与年度听歌报告横幅，解锁会员功能。 使用前请在BoxJS中添加订阅https://raw.git…<br><sub>作者：西八, 可莉🅥, Yuheng0101</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FKuWo.lpx) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/PDD.png" width="48" height="48" alt="拼多多"> | **[拼多多](plugins/PDD.lpx)** `2026-12-25` `PDD.lpx`<br>去广告净化（基于 Hey拼多多 v19）：去除开屏/弹窗广告，精简首页、商品页和个人中心；底栏「多多视频」可通过插件开关控制显示（默认显示，关掉…<br><sub>作者：西八,Hey-sayiwanna</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FPDD.lpx) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/SMZDM.png" width="48" height="48" alt="什么值得买"> | **[什么值得买](plugins/SMZDM.lpx)** `2026-12-25` `SMZDM.lpx`<br>去广告（基于可莉版规则）+ 我的页去「精选活动」+ 发布菜单清空 + 兴趣频道精简<br><sub>作者：西八去广告规则参考可莉、怎么肥事）</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FSMZDM.lpx) |
@@ -97,16 +89,6 @@
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/GitHubPushTime.jpg" width="48" height="48" alt="GitHub 星标推送时间"> | **[GitHub 星标推送时间](plugins/GitHubPushTime.lpx)** `2026-09-19` `GitHubPushTime.lpx`<br>在 GitHub App 星标列表语言后显示推送时间<br><sub>作者：TomCatXue</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FGitHubPushTime.lpx) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Discord.Translate.jpg" width="48" height="48" alt="Discord Translate"> | **[Discord Translate](plugins/Discord.Translate.plugin)** `` `Discord.Translate.plugin`<br>Discord 实时翻译 V1.20<br><sub>作者：DiscordLoon</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FDiscord.Translate.plugin) |
 
-## 图标库
-
-> 西八图标库 · 33 个图标 · 复制下面链接到 Loon「图标库」添加订阅
-
-```
-https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/App.json
-```
-
-[![订阅图标库](https://img.shields.io/badge/订阅图标库-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Ficon%2FApp.json)
-
 ## 分流
 
 > 4 个 · 点「安装」导入 Loon
@@ -117,6 +99,22 @@ https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/App.json
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/AI.png" width="48" height="48" alt="AI 规则"> | **[AI 规则](rules/AI.list)** `2026-05-31` `AI.list`<br>海外 AI 服务分流规则集<br><sub>远程规则集 · 一键订阅</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Frules%2FAI.list) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Apple.png" width="48" height="48" alt="Apple Intelligence"> | **[Apple Intelligence](rules/AppleIntelligence.list)** `` `AppleIntelligence.list`<br>Apple Intelligence 相关域名规则集<br><sub>远程规则集 · 一键订阅</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Frules%2FAppleIntelligence.list) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/dandanbuyu.png" width="48" height="48" alt="蛋蛋不语"> | **[蛋蛋不语](rules/dandan.list)** `` `dandan.list`<br>蛋蛋不语相关域名规则集<br><sub>远程规则集 · 一键订阅</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Frules%2Fdandan.list) |
+
+## 图标库
+
+> 西八图标库 · 76 个图标 · 复制下面链接到 Loon「图标库」添加订阅
+
+```
+https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/App.json
+```
+
+[![订阅图标库](https://img.shields.io/badge/订阅图标库-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Ficon%2FApp.json)
+
+## 主配置
+
+| 图标 | 名称 | 导入 |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/Loon.jpg" width="48" height="48" alt="主配置"> | **[Loon 主配置](profile/Loon.conf)** `2026-12-26` `Loon.conf`<br>同步自本人手机当前配置：GitHub/Muse/YouTube/Twitter/Telegram 策略组 + 地区时延优选 + 兜底，远程分流规则与插件列表齐全<br><sub>机场订阅与 MITM 证书已脱敏，导入后请自行填写订阅并生成证书</sub> | [![导入](https://img.shields.io/badge/导入-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fprofile%2FLoon.conf) |
 
 ---
 
