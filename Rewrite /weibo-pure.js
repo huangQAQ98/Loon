@@ -1054,7 +1054,7 @@
     }
     if (url.includes("/2/profile/me")) {
       try {
-        const bad = /年度报告|年度推荐|微博星宝|WBTI|跨年|我们的「夸」晚|夸晚|电影愿|墨鱼微博助手/;
+        const bad = /年度报告|年度推荐|微博星宝|WBTI|跨年|我们的「夸」晚|夸晚|电影愿|墨鱼微博助手|微博之夜|集卡|盛典|狂欢节|红人节/;
         const deep = (x) => {
           if (Array.isArray(x)) return x.filter((it) => {
             if (!it || typeof it !== "object") return true;
@@ -1063,7 +1063,7 @@
             const t = JSON.stringify(it.title || it.name || (it.header && it.header.title) || (it.data && (it.data.title || it.data.name || it.data.desc)) || "");
             if (bad.test(t)) return false;
             // 活动卡标题可能藏在 header/body 等嵌套字段里，整项兜底匹配（仅限带 itemId 的卡片项）
-            if (iid && /我们的「夸」晚|跨年狂欢节|墨鱼微博助手/.test(JSON.stringify(it))) return false;
+            if (iid && /我们的「夸」晚|跨年狂欢节|墨鱼微博助手|微博之夜|集卡赢|盛典内邀/.test(JSON.stringify(it))) return false;
             return true;
           }).map(deep);
           if (x && typeof x === "object") { for (const k of Object.keys(x)) x[k] = deep(x[k]); }
@@ -1154,6 +1154,27 @@
 
   return finish();
 
+  function isProfileActivityCard(item, iid) {
+    if (!item || iid === "profileme_mine" || iid === "100505_-_top8" ||
+        iid === "100505_-_manage" || iid === "100505_-_manage2") return false;
+    // itemId 特征：历年活动卡 id 都带活动名（weibonight2023/2026、hongbao、hongrenjie、kuawan…）
+    if (/^100505_-_/i.test(iid) &&
+        /(?:weibonight|kuawan|crossyear|hongbao|hongrenjie|meattent|festival|gala|shengdian|jika|activity|event)/i.test(iid)) return true;
+    const dt = item.data || {};
+    const head = item.header || {};
+    const text = [head.title, head.desc, head.subtitle, dt.title, dt.name, dt.desc]
+      .filter((x) => typeof x === "string").join(" ");
+    if (/微博之夜|我们的「夸」晚|跨年|狂欢节|集卡|盛典|晚会|红人节|年度报告|年度推荐|电影愿|墨鱼微博助手/.test(text)) return true;
+    // 结构特征：带大图 body/images + 底部入口 footer/items 的推广卡，且跳转指向活动页
+    const hasPic = Boolean(item.body || item.images || dt.pic || dt.image || dt.img);
+    const hasEntry = Boolean(item.footer || (Array.isArray(item.items) && item.items.length));
+    if (item.category === "card" && head.title && hasPic && hasEntry) {
+      const jump = JSON.stringify([item.click, item.scheme, dt.scheme, dt.url, head.click] || "");
+      if (/(?:activity|event|huodong|weibonight|kuawan|crossyear|festival|gala)/i.test(jump)) return true;
+    }
+    return false;
+  }
+
   function handleProfileMe(root) {
     if (root.mineinfo && root.mineinfo.uid) rememberSelfUid(root.mineinfo.uid);
     delete root.vipHeaderBgImage;
@@ -1194,6 +1215,9 @@
 
       // 广告横幅任何模式下均去除
       if (/^100505_-_ad/.test(iid)) continue;
+      // 通用活动推广卡（夸晚/微博之夜等轮换卡）：不看 canEdit，活动卡默认开启也会被删；
+      // 保留头像区/宫格/更多功能入口，用户自选模块（钱包/超话等）无活动特征不受影响
+      if (isProfileActivityCard(item, iid)) continue;
       // v25：任务中心卡片（「更多功能」里打开过的话会出现在「我」页）一律去除
       if (TASK_CARD_RE.test(iid)) continue;
 
