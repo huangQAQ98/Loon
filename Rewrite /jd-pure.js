@@ -360,6 +360,20 @@ try {
     const cb = x => { if (Array.isArray(x)) x.forEach(cb); else if (x && typeof x === "object") { if (Array.isArray(x.banners)) x.banners=[]; if (x.outBanner) delete x.outBanner; Object.values(x).forEach(cb); } };
     cb(obj);
   }
+
+  if (/functionId=uniformRecommend/i.test(url)) {
+    // 2026-12-27 推荐流惊喜优惠券领券卡: 只保留商品卡(sku_card且有价格),删领券/广告卡
+    const isCouponCard = w => {
+      if (!w || typeof w !== "object") return false;
+      const t = JSON.stringify(w);
+      if (/惊喜优惠券|立即领取|surpriseCoupon|couponCard/i.test(t)) return true;
+      if (w.expoBizType && w.expoBizType !== "sku_card") return true;
+      if (!w.wareId && !w.jdPrice && !w.wname) return true;
+      return false;
+    };
+    if (Array.isArray(obj?.wareInfoList)) obj.wareInfoList = obj.wareInfoList.filter(w => !isCouponCard(w));
+    if (obj?.tsConfig) { delete obj.tsConfig.nextCouponText; }
+  }
 } catch (e) {}
 
 $done(obj ? { body: JSON.stringify(obj) } : {});
