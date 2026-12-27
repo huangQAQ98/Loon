@@ -1,5 +1,5 @@
 #!name = 京东
-#!desc = 去广告净化：我的页去盲盒条/等待收货条/新年购物季横幅/信誉提醒条，首页去新品/外卖角标/右上角轮播广告/学生专区/品质生活/直播低价/新年购物季模块，商品详情比价（需先开启账号捕获，打开慢慢买进「我的」捕获后关闭）
+#!desc = 去广告净化：我的页去盲盒条/等待收货条/新年购物季横幅/信誉提醒条，首页去新品/外卖角标/右上角轮播广告/学生专区/品质生活/直播低价/新年购物季模块，商品详情比价（账号信息填慢慢买捕获值，或开启账号捕获打开慢慢买进「我的」捕获后关闭）
 #!openUrl = https://apps.apple.com/app/id414245413
 #!author = 西八[https://github.com/huangQAQ98/Loon],小白脸,githubdulong[https://github.com/githubdulong/Script],RuCu6[https://github.com/RuCu6],Maasea[https://github.com/Maasea/sgmodule]
 #!tag = 去广告, 界面净化, 比价
@@ -11,6 +11,7 @@
 
 [Argument]
 Capture=switch, false, true, tag=账号捕获, desc=开启后打开慢慢买进「我的」捕获账号，成功后关闭
+Cookies=input, "", tag=账号信息, desc=慢慢买账号：填捕获通知里的值（单值或完整串均可），留空则用捕获存储
 
 [Rule]
 AND, ((DOMAIN, api.m.jd.com), (PROTOCOL, TCP)), REJECT-NO-DROP
@@ -21,9 +22,9 @@ response if ${url} ~= /^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=ba
 response if ${url} ~= /^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=cart/i then response.json.delete([`cartLocationMap.loc_emptyCartFloor2`, `emptyCartRecommendFloor`])
 
 [Script]
-request if ${url} ~= /^https:\/\/apapia-sqk-weblogic\.manmanbuy\.com\/baoliao\/center\/menu$/i then script("https://rucu6.pages.dev/Scripts/jd_price.js") with enable=${Capture}, tag="manmanbuy_cookies", requires_body=true, binary_body_mode=false
+request if ${url} ~= /^https:\/\/apapia-sqk-weblogic\.manmanbuy\.com\/baoliao\/center\/menu$/i then script("https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/jd-price.js") with enable=${Capture}, tag="manmanbuy_cookies", requires_body=true, binary_body_mode=false
 response if ${url} ~= /^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=(?:deliverLayer|getTabHomeInfo|myOrderInfo|orderTrackBusiness|personinfoBusiness|start|welcomeHome)/i then script("https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/jd-pure.js") with tag="jingdong_noad", requires_body=true
-response if ${url} ~= /^https:\/\/in\.m\.jd\.com\/product\/graphext\/\d+\.html\?/i then script("https://rucu6.pages.dev/Scripts/jd_price.js") with tag="jd_price", requires_body=true
+response if ${url} ~= /^https:\/\/in\.m\.jd\.com\/product\/graphext\/\d+\.html\?/i then script("https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/jd-price.js", {${Cookies}}) with tag="jd_price", requires_body=true
 
 [MITM]
 hostname=apapia-sqk-weblogic.manmanbuy.com, api.m.jd.com, in.m.jd.com
