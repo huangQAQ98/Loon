@@ -17,6 +17,7 @@ Cookies=input, "", tag=账号信息, desc=慢慢买账号：填捕获通知里�
 AND, ((DOMAIN, api.m.jd.com), (PROTOCOL, TCP)), REJECT-NO-DROP
 
 [Rewrite]
+request if ${url} ~= /^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=(?:basicConfig|cart|deliverLayer|getTabHomeInfo|myOrderInfo|orderTrackBusiness|personinfoBusiness|start|welcomeHome)/i then request.header.del("available-dictionary") | request.header.set("accept-encoding", "gzip, br, deflate")
 request if ${url} ~= /^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=(?:cartCouponRecommendGoods|intelligentRecommendSku|obtainGrowingInfo|recommendShop|searchBoxWord|stationPullService)/i then reject_dict(200)
 response if ${url} ~= /^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=basicConfig/i then response.json.replace([`data.JDMessage.socketmonitor.isSocketEstablishedAhead`, `data.JDMessage.socketmonitor.isSocketReport`, `data.JDHttpToolKit.httpdns.httpdns`], [0, 0, 0])
 response if ${url} ~= /^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=cart/i then response.json.delete([`cartLocationMap.loc_emptyCartFloor2`, `emptyCartRecommendFloor`])
