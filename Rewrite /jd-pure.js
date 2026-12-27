@@ -332,10 +332,13 @@ try {
       else if (x && typeof x === "object") {
         if (Array.isArray(x.banners)) x.banners = [];
         if (x.outBanner) delete x.outBanner;
+        for (const k of Object.keys(x)) {
+          if (/^(rightCorner|rightTop|topRight|cornerAd|searchIcon)/i.test(k)) x[k] = typeof x[k] === "string" ? "" : (Array.isArray(x[k]) ? [] : {});
+        }
         Object.values(x).forEach(clearBanners);
       }
     };
-    clearBanners(obj?.floorList);
+    clearBanners(obj);
     if (Array.isArray(obj?.floorList)) {
       obj.floorList.forEach(f => { f.rightCornerImg = ""; });
       // 只过滤 hybrid 营销楼层，dynamicIcon 图标栏(含秒杀)绝不动；新年购物季=p promo-banner楼层，学生专区文案为学生专享/学生试用权益
@@ -348,6 +351,10 @@ try {
     }
   }
   if (url.includes("functionId=getTabHomeInfo")) walk(obj);
+  if (url.includes("functionId=start") || url.includes("functionId=homeArea") || url.includes("functionId=clientImage")) {
+    const cb = x => { if (Array.isArray(x)) x.forEach(cb); else if (x && typeof x === "object") { if (Array.isArray(x.banners)) x.banners=[]; if (x.outBanner) delete x.outBanner; for (const k of Object.keys(x)) if (/^(rightCorner|rightTop|topRight|cornerAd)/i.test(k)) x[k]=typeof x[k]==="string"?"":(Array.isArray(x[k])?[]:{}); Object.values(x).forEach(cb); } };
+    cb(obj);
+  }
 } catch (e) {}
 
 $done(obj ? { body: JSON.stringify(obj) } : {});
