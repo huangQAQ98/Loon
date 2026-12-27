@@ -275,13 +275,11 @@ if (url.includes("functionId=deliverLayer") || url.includes("functionId=orderTra
       "photoCeiling", // 顶部通栏动图推广
       // "recommend", // 为你推荐
       "ruleFloat", // 资质与规则
-      "searchIcon", // 右上角消费券
       "topRotate", // 左上角logo
       "tabBarAtmosphere" // 底部悬浮通栏推广
     ];
     // 首页 图层列表
-    obj.floorList.forEach(f => { f.rightCornerImg = ""; });
-      obj.floorList = obj.floorList.filter((i) => !delItems?.includes(i?.type));
+    obj.floorList = obj.floorList.filter((i) => !delItems?.includes(i?.type));
   }
   // 首页 顶部背景图
   // if (obj?.topBgImgBig) {
@@ -324,23 +322,28 @@ try {
       obj.multipleTabs.content.data = obj.multipleTabs.content.data.filter(t => t.tabName !== "新品");
       for (const t of obj.multipleTabs.content.data) { delete t.searchWordImg; delete t.ildlottieUrl; delete t.labelNormal; delete t.labelDark; delete t.labelDeep; t.keepLabel = 0; }
     }
-    delete obj.searchIcon; delete obj.topRightAd; delete obj.rightTopAd;
+    delete obj.topRightAd; delete obj.rightTopAd;
     // 2026-12-27 首页右上角轮播: multipleTabs rightCorner + 各楼层 banners/outBanner(bannerPos=right)
     if (obj?.multipleTabs) { obj.multipleTabs.rightCornerImg = ""; obj.multipleTabs.rightCorner = ""; obj.multipleTabs.rightCornerColor = ""; }
-    const clearBanners = x => {
-      if (Array.isArray(x)) x.forEach(clearBanners);
+    // 只清 promo-banner 楼层的 banners/outBanner，不动 topTab 分类 rightCorner 与 searchIcon
+    const clearPromo = x => {
+      if (Array.isArray(x)) x.forEach(clearPromo);
       else if (x && typeof x === "object") {
-        if (Array.isArray(x.banners)) x.banners = [];
-        if (x.outBanner) delete x.outBanner;
-        for (const k of Object.keys(x)) {
-          if (/^(rightCorner|rightTop|topRight|cornerAd|searchIcon)/i.test(k)) x[k] = typeof x[k] === "string" ? "" : (Array.isArray(x[k]) ? [] : {});
-        }
-        Object.values(x).forEach(clearBanners);
+        if (x.businessType === "promo-banner") {
+          const clr = y => {
+            if (Array.isArray(y)) y.forEach(clr);
+            else if (y && typeof y === "object") {
+              if (Array.isArray(y.banners)) y.banners = [];
+              if (y.outBanner) delete y.outBanner;
+              Object.values(y).forEach(clr);
+            }
+          };
+          clr(x);
+        } else Object.values(x).forEach(clearPromo);
       }
     };
-    clearBanners(obj);
+    clearPromo(obj);
     if (Array.isArray(obj?.floorList)) {
-      obj.floorList.forEach(f => { f.rightCornerImg = ""; });
       // 只过滤 hybrid 营销楼层，dynamicIcon 图标栏(含秒杀)绝不动；新年购物季=p promo-banner楼层，学生专区文案为学生专享/学生试用权益
       obj.floorList = obj.floorList.filter(f => {
         if (f?.type !== "hybrid") return true;
@@ -352,7 +355,7 @@ try {
   }
   if (url.includes("functionId=getTabHomeInfo")) walk(obj);
   if (url.includes("functionId=start") || url.includes("functionId=homeArea") || url.includes("functionId=clientImage")) {
-    const cb = x => { if (Array.isArray(x)) x.forEach(cb); else if (x && typeof x === "object") { if (Array.isArray(x.banners)) x.banners=[]; if (x.outBanner) delete x.outBanner; for (const k of Object.keys(x)) if (/^(rightCorner|rightTop|topRight|cornerAd)/i.test(k)) x[k]=typeof x[k]==="string"?"":(Array.isArray(x[k])?[]:{}); Object.values(x).forEach(cb); } };
+    const cb = x => { if (Array.isArray(x)) x.forEach(cb); else if (x && typeof x === "object") { if (Array.isArray(x.banners)) x.banners=[]; if (x.outBanner) delete x.outBanner; Object.values(x).forEach(cb); } };
     cb(obj);
   }
 } catch (e) {}

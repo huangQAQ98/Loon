@@ -24,7 +24,7 @@ response if ${url} ~= /^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=ca
 
 [Script]
 request if ${url} ~= /^https:\/\/apapia-sqk-weblogic\.manmanbuy\.com\/baoliao\/center\/menu$/i then script("https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/jd-price.js") with enable=${Capture}, tag="manmanbuy_cookies", requires_body=true, binary_body_mode=false
-response if ${url} ~= /^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=(?:clientImage|deliverLayer|getTabHomeInfo|homeArea|myOrderInfo|orderTrackBusiness|personinfoBusiness|start|welcomeHome)/i then script("https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/jd-pure.js?v=20261227d") with tag="jingdong_noad", requires_body=true
+response if ${url} ~= /^https:\/\/api\.m\.jd\.com\/client\.action\?functionId=(?:clientImage|deliverLayer|getTabHomeInfo|homeArea|myOrderInfo|orderTrackBusiness|personinfoBusiness|start|welcomeHome)/i then script("https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/jd-pure.js?v=20261227e") with tag="jingdong_noad", requires_body=true
 response if ${url} ~= /^https:\/\/in\.m\.jd\.com\/product\/graphext\/\d+\.html\?/i then script("https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/jd-price.js", {${Cookies}}) with tag="jd_price", requires_body=true
 
 [MITM]
