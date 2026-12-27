@@ -323,6 +323,8 @@ try {
       for (const t of obj.multipleTabs.content.data) { delete t.searchWordImg; delete t.ildlottieUrl; delete t.labelNormal; delete t.labelDark; delete t.labelDeep; t.keepLabel = 0; }
     }
     delete obj.topRightAd; delete obj.rightTopAd;
+    // 2026-12-27 右上角药丸轮播真身=promotionTabs(巅峰秒杀/服饰保暖/小天才手表轮换)，清数据保留结构
+    if (obj?.promotionTabs?.content?.data) obj.promotionTabs.content.data = [];
     // 2026-12-27 首页右上角轮播: multipleTabs rightCorner + 各楼层 banners/outBanner(bannerPos=right)
     if (obj?.multipleTabs) { obj.multipleTabs.rightCornerImg = ""; obj.multipleTabs.rightCorner = ""; obj.multipleTabs.rightCornerColor = ""; }
     // 只清 promo-banner 楼层的 banners/outBanner，不动 topTab 分类 rightCorner 与 searchIcon
