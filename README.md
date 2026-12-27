@@ -11,6 +11,7 @@
 
 ## 最近更新
 
+- **2026-12-27** 京东：修复商品详情比价接线（捕获改挂 jd_price.js，需重新捕获慢慢买账号）
 - **2026-12-27** 京东：去除首页右上角轮播广告
 - **2026-12-27** 京东：修复首页过滤，恢复秒杀栏，删除学生专区与新年购物季
 - **2026-12-26** 京东：修复首页学生专区/品质生活/直播低价/新年购物季楼层过滤
@@ -28,7 +29,7 @@
 
 | 图标 | 名称 | 安装 |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/JD.png" width="48" height="48" alt="京东"> | **[京东](plugins/JD.lpx)** `2026-12-27` `JD.lpx`<br>去广告净化：我的页去盲盒条/等待收货条/新年购物季横幅/信誉提醒条，首页去新品/外卖角标/右上角轮播广告/学生专区/品质生活/直播低价/新年购物季模块，商品详情比价<br><sub>作者：西八,小白脸,githubdulong,RuCu6,Maasea</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FJD.lpx) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/JD.png" width="48" height="48" alt="京东"> | **[京东](plugins/JD.lpx)** `2026-12-27` `JD.lpx`<br>去广告净化：我的页去盲盒条/等待收货条/新年购物季横幅/信誉提醒条，首页去新品/外卖角标/右上角轮播广告/学生专区/品质生活/直播低价/新年购物季模块，商品详情比价（需先开启账号捕获，打开慢慢买进「我的」捕获后关闭）<br><sub>作者：西八,小白脸,githubdulong,RuCu6,Maasea</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FJD.lpx) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/CaiYun.png" width="48" height="48" alt="彩云天气Pro"> | **[彩云天气Pro](plugins/CaiYun.lpx)** `2026-12-26` `CaiYun.lpx`<br>去除彩云天气Pro广告：首页/我的页弹窗与推广、会员横幅、完善资料领SVIP胶囊、奖励计划卡片、工具箱模块、底栏小助手入口、消息红色角标，保留 …<br><sub>作者：西八, 可莉🅥</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FCaiYun.lpx) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/GKLD.png" width="48" height="48" alt="公考雷达"> | **[公考雷达](plugins/GKLD.lpx)** `2026-12-25` `GKLD.lpx`<br>合并版：去开屏/弹窗/浮窗/角标/横条广告（Hey公考雷达 v5）+ 星钻会员解锁（gkld）+ 拦截友盟与上报；「我的」页横幅往下全删，只留头…<br><sub>作者：西八去广告脚本 by Hey-sayiwanna，会员脚本 by xiaomaoJT）</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FGKLD.lpx) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/KuWo.png" width="48" height="48" alt="酷我音乐"> | **[酷我音乐](plugins/KuWo.lpx)** `2026-12-25` `KuWo.lpx`<br>过滤酷我音乐广告，去除首页用户信息行、推荐卡片排与年度听歌报告横幅，解锁会员功能。 使用前请在BoxJS中添加订阅https://raw.git…<br><sub>作者：西八, 可莉🅥, Yuheng0101</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?sub=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FKuWo.lpx) |
