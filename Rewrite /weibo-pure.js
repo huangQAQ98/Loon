@@ -1054,11 +1054,17 @@
     }
     if (url.includes("/2/profile/me")) {
       try {
-        const bad = /年度报告|年度推荐|微博星宝|WBTI|跨年|我们的「夸」晚|夸晚|电影愿/;
+        const bad = /年度报告|年度推荐|微博星宝|WBTI|跨年|我们的「夸」晚|夸晚|电影愿|墨鱼微博助手/;
         const deep = (x) => {
           if (Array.isArray(x)) return x.filter((it) => {
-            const t = JSON.stringify(it && (it.title || it.name || (it.data && (it.data.title || it.data.name)) || ""));
-            return !bad.test(t);
+            if (!it || typeof it !== "object") return true;
+            const iid = String(it.itemId || "");
+            if (iid === "profileme_mine" || iid === "100505_-_top8") return true;
+            const t = JSON.stringify(it.title || it.name || (it.header && it.header.title) || (it.data && (it.data.title || it.data.name || it.data.desc)) || "");
+            if (bad.test(t)) return false;
+            // 活动卡标题可能藏在 header/body 等嵌套字段里，整项兜底匹配（仅限带 itemId 的卡片项）
+            if (iid && /我们的「夸」晚|跨年狂欢节|墨鱼微博助手/.test(JSON.stringify(it))) return false;
+            return true;
           }).map(deep);
           if (x && typeof x === "object") { for (const k of Object.keys(x)) x[k] = deep(x[k]); }
           return x;
