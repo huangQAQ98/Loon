@@ -2,7 +2,7 @@
 
 const url = $request.url;
 if (!$response.body) $done({});
-let obj = JSON.parse($response.body);
+let obj; try { obj = JSON.parse($response.body); } catch (e) { $done({}); }
 
 if (url.includes("functionId=deliverLayer") || url.includes("functionId=orderTrackBusiness")) {
   // 物流页面
@@ -350,4 +350,4 @@ try {
   if (url.includes("functionId=getTabHomeInfo")) walk(obj);
 } catch (e) {}
 
-$done({ body: JSON.stringify(obj) });
+$done(obj ? { body: JSON.stringify(obj) } : {});
