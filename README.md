@@ -11,6 +11,7 @@
 
 ## 最近更新
 
+- **2026-12-29** 最美壁纸：首页去「连续签到送VIP」签到横幅
 - **2026-12-27** 京东：首页去右上角轮播广告、学生专区与新年购物季（恢复秒杀栏）；修复商品详情比价（支持在参数「账号信息」直接输入慢慢买账号，也可开启账号捕获打开慢慢买进「我的」捕获）；放行首页分页推荐接口，修复下拉刷新「网络连接不佳」；规避 dcb 字典压缩响应，修复首页净化偶发失效（轮播/品牌日大横幅回来），脚本加版本参数强制刷新并更新防缓存版本，拦截物料广告接口；收窄清理范围恢复分类入口与搜索图标；定位右上角药丸轮播为 promotionTabs 并清除；推荐流去惊喜优惠券领券卡
 - **2026-12-27** 微博：我的页去活动卡与墨鱼微博助手入口（去掉墨鱼 profile/me 脚本改由自写净化接管，活动卡改通用过滤，夸晚/微博之夜等轮换卡一并去掉）
 - **2026-12-27** 公考雷达：同步 Hey v6，支持 6.8.0.1，修复无参数请求与接口小版本升级漏匹配，主域名直连提速；保留我的页净化与星钻会员
@@ -59,7 +60,7 @@
 
 | 图标 | 名称 | 安装 |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/ZMBZ.png" width="48" height="48" alt="最美壁纸"> | **[最美壁纸](plugins/ZMBZ.lpx)** `2026-12-25` `ZMBZ.lpx`<br>解锁会员，移除悬浮/横幅/轮播广告，去除首页专辑大图与入口六宫格，精简我的页面<br><sub>作者：西八,可莉</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FZMBZ.lpx) |
+| <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/ZMBZ.png" width="48" height="48" alt="最美壁纸"> | **[最美壁纸](plugins/ZMBZ.lpx)** `2026-12-29` `ZMBZ.lpx`<br>解锁会员，移除悬浮/横幅/轮播广告，去除首页专辑大图、入口六宫格与签到横幅，精简我的页面<br><sub>作者：西八,可莉</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FZMBZ.lpx) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/RevenueCat.png" width="48" height="48" alt="RevenueCat"> | **[RevenueCat](plugins/RevenueCat.lpx)** `2026-12-02` `RevenueCat.lpx`<br>RevenueCat系列解锁合集，在设置中选择需要使用的原作者脚本以使用此插件。<br><sub>作者：chxm1023, ddgksf2013, Guding88</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FRevenueCat.lpx) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/refs/heads/main/icon/ddby.png" width="48" height="48" alt="蛋蛋不语"> | **[蛋蛋不语](plugins/dandanvip.lpx)** `2026-11-30` `dandanvip.lpx`<br>解锁蛋蛋不语VIP会员功能<br><sub>作者：Curtinp118,西八</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2Fdandanvip.lpx) |
 | <img src="https://raw.githubusercontent.com/huangQAQ98/Loon/main/icon/iTunes.png" width="48" height="48" alt="iTunes"> | **[iTunes](plugins/iTunes.lpx)** `2026-11-02` `iTunes.lpx`<br>iTunes系列解锁合集，在设置中选择需要使用的原作者脚本以使用此插件。<br><sub>作者：chxm1023, ddgksf2013, Guding88</sub> | [![安装](https://img.shields.io/badge/安装-007AFF?style=for-the-badge)](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2FhuangQAQ98%2FLoon%2Fmain%2Fplugins%2FiTunes.lpx) |
