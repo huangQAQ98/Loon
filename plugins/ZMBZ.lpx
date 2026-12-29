@@ -12,10 +12,11 @@
 [Rewrite]
 request if ${url} ~= /^https:\/\/api\.fzxhmy\.com\/seek\/trendingword\?/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/api\.fzxhmy\.com\/tone\/trending\?/i then reject_dict(200)
+request if ${url} ~= /^https:\/\/sign\.fzxhmy\.com\/sign\/v2\/info/i then reject(404)
 
 [Script]
-response if ${url} ~= /^https:\/\/(?:api|sign)\.fzxhmy\.com\/(?:unique\/(?:backgrounds|landinginitialize|division\/material)|image\/fetch|avatar\/landing|background\/overview|member\/details|creator\/newcomers|np\/overview|landing\/initialize|sign\/v2\/info)/i then script("https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/zuimeibizhi-pure.js?v=20261229") with tag="解锁最美壁纸会员+首页净化", requires_body=true, timeout=60
+response if ${url} ~= /^https:\/\/api\.fzxhmy\.com\/(?:unique\/(?:backgrounds|landinginitialize|division\/material)|image\/fetch|avatar\/landing|background\/overview|member\/details|creator\/newcomers|np\/overview|landing\/initialize)/i then script("https://raw.githubusercontent.com/huangQAQ98/Loon/main/Rewrite%20/zuimeibizhi-pure.js?v=20261229b") with tag="解锁最美壁纸会员+首页净化", requires_body=true, timeout=60
 response if ${url} ~= /^https:\/\/api\.fzxhmy\.com\/core\/initialize\?/i then script("https://kelee.one/Resource/JavaScript/iWallBiZhi/core_initialize.js") with tag="移除首页广告配置", requires_body=true
 
 [MITM]
-hostname = api.fzxhmy.com, sign.fzxhmy.com
+hostname = api.fzxhmy.com
