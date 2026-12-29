@@ -15,7 +15,7 @@ try {
   }
   if ($request.url.includes("/sign/v2/info")) {
     let j = JSON.parse(d);
-    if (j.data) { j.data.days = []; }
+    j.data = null;
     d = JSON.stringify(j);
   }
   d = d.replace(/isLock":\s*\d/g, 'isLock": 1')
